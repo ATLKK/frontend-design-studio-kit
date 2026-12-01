@@ -1,0 +1,149 @@
+/* ==========================================================================
+   6 Switchable Visual Identity Worlds
+   Usage: <html data-identity="swiss"> | "instrument" | "tactile" | "industrial" | "luxury" | "flexoki"
+   Changes NOT only colors, but radii, borders, elevation physics, and font stacks.
+   ========================================================================== */
+
+/* 01. SWISS PRINT & EDITORIAL */
+[data-identity="swiss"] {
+  --bg: #FAFAF8;
+  --bg-2: #F1F0EB;
+  --ui: #D8D6CE;
+  --ui-2: #B8B5AA;
+  --ui-3: #111111;
+  --tx: #111111;
+  --tx-2: #5C5B57;
+  --tx-3: #8F8D85;
+  --accent: #D92D20;
+  --accent-hover: #B42318;
+  --accent-fg: #FAFAF8;
+  --link: #0047FF;
+  --radius-control: 2px;
+  --radius-surface: 0px;
+  --border-w: 1px;
+  --shadow-card: none;
+  --shadow-float: 0 12px 32px rgba(17, 17, 17, 0.12);
+  --font-display: "Instrument Serif", "Newsreader", Georgia, serif;
+  --font-sans: "Hanken Grotesk", "Inter Tight", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+/* 02. DARK PRECISION INSTRUMENT (Linear / Raycast / Vercel) */
+[data-identity="instrument"] {
+  --bg: #09090B;
+  --bg-2: #111113;
+  --ui: rgba(255, 255, 255, 0.08);
+  --ui-2: rgba(255, 255, 255, 0.14);
+  --ui-3: rgba(255, 255, 255, 0.24);
+  --tx: #F4F4F5;
+  --tx-2: #8E8E93;
+  --tx-3: #52525B;
+  --accent: #FAFAFA;
+  --accent-hover: #E4E4E7;
+  --accent-fg: #09090B;
+  --link: #38BDF8;
+  --radius-control: 8px;
+  --radius-surface: 12px;
+  --border-w: 1px;
+  --shadow-card: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-float: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 24px 48px rgba(0, 0, 0, 0.7);
+  --font-display: "Geist", "Satoshi", system-ui, sans-serif;
+  --font-sans: "Geist", "Satoshi", system-ui, sans-serif;
+  --font-mono: "Geist Mono", "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* 03. TACTILE CONSUMER SOFT (Apple / Airbnb / Superhuman) */
+[data-identity="tactile"] {
+  --bg: #FFFFFF;
+  --bg-2: #F6F6F4;
+  --ui: rgba(24, 24, 27, 0.08);
+  --ui-2: rgba(24, 24, 27, 0.14);
+  --ui-3: rgba(24, 24, 27, 0.22);
+  --tx: #18181B;
+  --tx-2: #636366;
+  --tx-3: #A1A1AA;
+  --accent: #0071E3;
+  --accent-hover: #005BB5;
+  --accent-fg: #FFFFFF;
+  --link: #0071E3;
+  --radius-control: 12px;
+  --radius-surface: 20px;
+  --border-w: 1px;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px -6px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(0, 0, 0, 0.04);
+  --shadow-float: 0 2px 6px rgba(0, 0, 0, 0.06), 0 24px 48px -12px rgba(0, 0, 0, 0.16), 0 0 0 1px rgba(0, 0, 0, 0.05);
+  --font-display: "Bricolage Grotesque", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Manrope", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* 04. NEO-BRUTALIST INDUSTRIAL (Teenage Engineering / Hardware) */
+[data-identity="industrial"] {
+  --bg: #ECEBE6;
+  --bg-2: #E2E0D8;
+  --ui: #121212;
+  --ui-2: #121212;
+  --ui-3: #FF4D00;
+  --tx: #121212;
+  --tx-2: #4A4945;
+  --tx-3: #7A7872;
+  --accent: #FF4D00;
+  --accent-hover: #E04400;
+  --accent-fg: #FFFFFF;
+  --link: #121212;
+  --radius-control: 3px;
+  --radius-surface: 2px;
+  --border-w: 1.5px;
+  --shadow-card: 3px 3px 0 #121212;
+  --shadow-float: 5px 5px 0 #121212;
+  --font-display: "Space Grotesk", "Syne", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+/* 05. ORGANIC LUXURY & BOUTIQUE (Aesop / Architecture / Editorial) */
+[data-identity="luxury"] {
+  --bg: #F4F0EA;
+  --bg-2: #EAE4DA;
+  --ui: #D8CFC2;
+  --ui-2: #BEB2A0;
+  --ui-3: #1F1B18;
+  --tx: #1F1B18;
+  --tx-2: #6E655E;
+  --tx-3: #9E948B;
+  --accent: #1F1B18;
+  --accent-hover: #3B342E;
+  --accent-fg: #F4F0EA;
+  --link: #8C6239;
+  --radius-control: 999px;
+  --radius-surface: 0px;
+  --border-w: 1px;
+  --shadow-card: none;
+  --shadow-float: 0 20px 50px -15px rgba(31, 27, 24, 0.16);
+  --font-display: "Cormorant Garamond", "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", "Outfit", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+/* 06. WARM ANALOG INK (Flexoki 2.0 — Notes / Docs / Knowledge) */
+[data-identity="flexoki"] {
+  --bg: #FFFCF0;
+  --bg-2: #F2F0E5;
+  --ui: #E6E4D9;
+  --ui-2: #DAD8CE;
+  --ui-3: #CECDC3;
+  --tx: #100F0F;
+  --tx-2: #6F6E69;
+  --tx-3: #B7B5AC;
+  --accent: #BC5215;
+  --accent-hover: #9D4310;
+  --accent-fg: #FFFCF0;
+  --link: #205EA6;
+  --radius-control: 8px;
+  --radius-surface: 10px;
+  --border-w: 1px;
+  --shadow-card: 0 1px 2px rgba(16, 15, 15, 0.05);
+  --shadow-float: 0 16px 36px -8px rgba(16, 15, 15, 0.12);
+  --font-display: "Newsreader", Georgia, serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}

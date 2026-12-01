@@ -1,11 +1,12 @@
-# Antigravity / Gemini Instructions — Frontend Design Studio Kit
+# Antigravity / Gemini Instructions — Frontend Design Studio Kit (v2.0)
 
-Follow all instructions, skills, design tokens, templates, and verification standards defined in [AGENTS.md](./AGENTS.md).
+Follow the 4-phase workflow, 6 visual identities, Design Turing Test, and audit standards defined in [AGENTS.md](./AGENTS.md).
 
 ## Active Skills in this Kit
 - `.agents/skills/design-system-architect/SKILL.md`
 - `.agents/skills/anti-slop-taste/SKILL.md`
 - `.agents/skills/motion-craft/SKILL.md`
+- `.agents/skills/slop-detector/SKILL.md`
 - `.agents/skills/ui-quality-audit/SKILL.md`
 
-Always default to Flexoki 2.0 tokens (`tokens/flexoki.css`), Emil Kowalski motion timings (`tokens/motion-tokens.ts`), and the 62-rule audit (`references/audit-checklist-62.md`) unless the user overrides them explicitly.
+Never default blindly to one palette or system fallback fonts. Select an identity from `references/visual-identities-catalog.md`, load real web fonts, and score `<= 3/20` on the `slop-detector` Design Turing Test before finishing.
