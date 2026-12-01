@@ -23,7 +23,7 @@ Combina engenharia de qualidade (**Impeccable**), prevenção real de **AI Slop 
 ## 2. Anti-AI-Slop Estrutural — Geração 1 & Geração 2 (15–26)
 - [ ] **15.** Zero AI Slop Gen-1: `#0F172A` + gradientes roxo/ciano, pílulas `✨ Powered by AI`, 3 cards idênticos com emojis.
 - [ ] **16.** Zero AI Slop Gen-2: monocultura *"Claude Beige + `Instrument Serif` com 1 palavra em itálico + eyebrow mono + botão terracota + card KPI de brinquedo"*.
-- [ ] **17.** Estrutura genuinamente escolhida (`molds/structural-archetypes.mold.md`), não apenas troca de cores no mesmo esqueleto SaaS.
+- [ ] **17.** Layout limpo e bem acabado (`molds/artisanal-patterns.mold.md` + `references/artisanal-craft-details.md`), com raios aninhados (`outer = inner + padding`) e sombras suaves em 3 camadas — sem exageros experimentais nem template genérico.
 - [ ] **18.** Páginas de marca/marketing possuem **mídia real** (fotografia, arte sob medida, vídeo ou produto vivo) — nunca 100% caixinhas CSS + ícones Lucide.
 - [ ] **19.** Zero eyebrows com middle dot (`·` / `•`, ex.: `PRODUTO · V2.4`).
 - [ ] **20.** Zero copy de antítese binária LLM (*"X, não Y"*) e zero buzzwords (*"zero ruído visual"*, *"escale seu fluxo"*).
@@ -32,7 +32,7 @@ Combina engenharia de qualidade (**Impeccable**), prevenção real de **AI Slop 
 - [ ] **23.** Existe **1 escolha autoral de risco** preservada nas iterações (não regrediu à média).
 - [ ] **24.** Zero cores hex hardcoded espalhadas fora dos arquivos de tokens/tema.
 - [ ] **25.** No máximo **1 cor de destaque** dominante (ou monocromático real) respeitando a regra 60/30/10.
-- [ ] **26.** Nota no `slop-detector` (12 sinais) comprovadamente **`<= 4/24`**.
+- [ ] **26.** Nota no `slop-detector` (10 sinais) comprovadamente **`<= 3/20`**.
 
 ## 3. Layout, Espaçamento & Responsividade (27–38)
 - [ ] **27.** Zero overflow horizontal (`scrollWidth <= innerWidth`) em `390px`, `768px`, `1280px` e `1440px`.

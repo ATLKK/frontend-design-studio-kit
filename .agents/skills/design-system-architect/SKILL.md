@@ -1,52 +1,46 @@
 ---
 name: design-system-architect
 description: >-
-  Architect a genuinely original UI from Structure and Real Media FIRST —
-  before picking fonts or colors. Prevents skin-swapping generic skeletons and
-  avoids both Gen-1 (purple/navy) and Gen-2 (Claude beige + Instrument Serif)
-  AI slop. Activate whenever starting a new site, app, or redesign.
+  Design clean, simple, artisanal web interfaces that avoid BOTH AI slop
+  (Gen-1 purple/navy & Gen-2 beige/Instrument Serif clichés) AND over-engineered
+  experimental gimmicks. Focuses on calm structure, tactile micro-details
+  (nested radii, 3-layer elevation, button bevels), and human copy.
 ---
 
-# Design System Architect Skill (v3.0 — Structure & Media First)
+# Design System Architect Skill (v5.0 — Quiet Artisanal Craft)
 
-> **Rule #0 — Structure & Substance Before Palette:** Color palettes and font swaps do NOT cure AI slop. Always decide (1) **Structural Archetype**, (2) **Real Media / Product Anchor**, and (3) **Deliberate Brand Risk** BEFORE touching colors or CSS variables.
-
----
-
-## 1. Mandatory 4-Decision Spec (`templates/design-spec.template.md`)
-
-Never jump straight to code. Lock these 4 decisions first:
-
-### Decision 1 — Break Basic Web Reflexes (`references/divergence-techniques.md` + `molds/structural-archetypes.mold.md`)
-NEVER default to *"horizontal `h-16` topbar + `max-w-6xl mx-auto` + stacked rectangular cards"*. Break at least **2 of the 5 basic template reflexes** (navigation geometry, spatial model, physical materiality, extreme typographic scale, meaningful tactile interaction) by picking ONE radically distinct archetype:
-1. **Kinetic Poster + Vertical Rail:** Rotated `writing-mode: vertical-rl` edge nav, `12vw–16vw` cursor-reactive variable typography, halftone artwork split, zero horizontal topbar.
-2. **Spatial Workbench / Draggable Pinboard:** Freeform interactive canvas where artifacts can be dragged, stacked, and inspected over a drafting grid with a bottom OS dock.
-3. **Tactile Hardware Instrument:** Molded physical chassis, recessed dot-matrix display, interactive rotary dials and physical rocker switches (Dieter Rams / Teenage Engineering feel).
-4. **Editorial Broadsheet with Marginalia Gutter:** Real newspaper masthead, `180px` outer marginalia footnote gutter, vertical column rules, oversized drop-cap, halftone imagery.
-5. **Brutalist Hypertext Command Archive:** Zero rounded corners, stark inverted selection bar, instant `0ms` keyboard navigation (`J`/`K`/`Enter`) + live inspector.
-
-### Decision 2 — Define the Real Media Anchor (Ban "100% CSS-Only Pages")
-Specify what anchors the page visually outside of CSS rectangles and Lucide icons:
-- Real art-directed photography (with consistent lighting, aspect ratio, and framing)
-- Bespoke custom SVG illustration / architectural diagram / interactive WebGL or Canvas visual
-- Real detailed product interface (actual workflows, not fake 4-bar toy KPI boxes)
-
-### Decision 3 — Select Typography & Visual Direction (`references/visual-identities-catalog.md`)
-- Choose a **non-saturated font pairing** (avoid `Inter` defaults AND avoid the 2025–2026 `Instrument Serif` italic monoculture!).
-- Select palette & materiality matching the business domain — NOT one default theme for everything.
-- Use Flexoki (`tokens/flexoki.css`) **specifically** when warm analog paper/ink fits the product (reading, writing, docs, knowledge apps), NOT blindly for every brand.
-
-### Decision 4 — Declare 1 Deliberate Opinionated Risk + Subtraction List
-- **Opinionated Risk:** Name ONE visual decision that breaks statistical averaging (e.g., *"navigation pinned vertically on the left edge"*, *"zero bordered cards anywhere on the landing page"*, *"monochrome black/white with one harsh red utility line"*, *"full-bleed 90dvh photograph with bottom-left 14px caption"*).
-- **Explicit Ban List for this project:** e.g., *"Zero `·` eyebrows, zero `X, not Y` copy, zero decorative `⌘K`, zero 3-card grids."*
+> **Philosophy:** Most people don't want a bizarre experimental website. They want a **clean, calm, intuitive interface** where subtle human craft in the small details eliminates the "made by AI" stigma.
 
 ---
 
-## 2. Production Stack (from `references/stack-17-repos.md`)
+## 1. Aim for the Sweet Spot (Avoid Both Extremes)
+- **Avoid AI Slop:** purple/indigo gradients on `#0F172A`, Gen-2 *"Claude Beige + Instrument Serif italic"* uniform, `·` eyebrows, toy 4-bar KPI cards, fake `● Online` / `⌘K` chrome, and LLM buzzwords.
+- **Avoid Experimental Over-Engineering:** weird navigation or gimmicky controls that slow down everyday users.
+- **Target Quiet Craft (`references/artisanal-craft-details.md`):** Familiar, effortless structure elevated by:
+  1. Mathematically nested border radii (`outerRadius = innerRadius + padding`)
+  2. Tactile primary buttons (`inset 0 1px 0 rgba(255,255,255,0.16)` top highlight + subtle contact shadow + `scale(0.985)` press)
+  3. 3-layer ambient elevation (`ring + contact + ambient`) instead of crude `shadow-lg`
+  4. Calm 2-step surface hierarchy (clean canvas + 1 subtle surface step + hairline `1px` dividers instead of card walls)
+  5. Crisp, non-saturated human typography (`Onest`, `Figtree`, `Switzer`, `Schibsted Grotesk`, `Public Sans`, `IBM Plex Sans`, `Newsreader`)
 
-- **Styling:** Tailwind CSS v4 + semantic CSS variables (`tokens/identities.css` or `tokens/flexoki.css`)
-- **Accessible Primitives:** Radix UI / shadcn/ui — **heavily restyled** (never ship default shadcn look on marketing pages!)
-- **Icons:** Lucide React (`strokeWidth={1.5}` or `1.75`) — used sparingly for real UI actions, NEVER as decorative boxes above marketing paragraphs
-- **Motion:** Motion (`motion/react`) + `tokens/motion-tokens.ts` (`< 300ms`, `cubic-bezier(0.23, 1, 0.32, 1)`)
-- **Controls:** Floating UI, Sonner, dnd kit, Recharts (real labeled axes & tooltips — never toy bars)
-- **Verification:** Storybook + Playwright (`templates/playwright-visual-check.spec.ts`)
+---
+
+## 2. Start Every Project with 3 Simple Decisions (`templates/design-spec.template.md`)
+
+1. **Everyday Pattern (`molds/artisanal-patterns.mold.md`):**
+   - **01 — Clean Product Landing** (direct headline, real working product slice, borderless feature pillars)
+   - **02 — Calm App / Settings / Dashboard** (quiet sidebar, clean list/table, tactile controls, `tabular-nums`)
+   - **03 — Reading / Docs / Editorial** (`60–62ch` measure, calm serif heading, hairline dividers, zero cards)
+2. **Palette & Typography (`references/visual-identities-catalog.md`):**
+   - Pick a restrained neutral canvas + 1 honest functional accent (or Flexoki `tokens/flexoki.css` for reading/knowledge apps).
+   - Load real web fonts (never `Inter` default, never cliché `Instrument Serif` italic).
+3. **Subtraction List:** Explicitly ban `·` eyebrows, *"X, não Y"* copy, nested card walls, decorative icons above marketing paragraphs, and fake status indicators.
+
+---
+
+## 3. Production Stack (`references/stack-17-repos.md`)
+- Tailwind CSS v4 + semantic variables (`tokens/identities.css` or `tokens/flexoki.css`)
+- Radix UI / shadcn/ui (restyled with quiet borders & nested radii)
+- Lucide React (functional UI actions only, `strokeWidth={1.6}`)
+- Motion (`tokens/motion-tokens.ts` — `< 220ms`, `cubic-bezier(0.23, 1, 0.32, 1)`)
+- Floating UI, Sonner, dnd kit, Recharts, Storybook, Playwright

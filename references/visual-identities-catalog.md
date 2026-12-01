@@ -1,6 +1,6 @@
 # Direções Visuais & Tipografia Não-Saturada (v3.0)
 
-> **Aviso Crítico:** Trocar paleta e fonte mantendo o mesmo esqueleto de template **NÃO tira a cara de IA**. Escolha primeiro um **arquétipo estrutural** em `molds/structural-archetypes.mold.md` e um **ativo visual real** (fotografia, arte sob medida ou produto vivo). Só então aplique uma das direções abaixo.
+> **Princípio:** Escolha uma direção calma e coerente com o produto e aplique os 8 detalhes artesanais de `references/artisanal-craft-details.md` junto com um dos 3 moldes limpos em `molds/artisanal-patterns.mold.md`.
 
 ---
 

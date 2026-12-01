@@ -1,30 +1,32 @@
-# Frontend Design Studio Kit v4.0 — Radical Divergence, Real Craft & Zero Slop
+# Frontend Design Studio Kit v5.0 — Base Artesanal, Limpa e Sem Estigma de IA
 
-Uma base autocontida de **5 Skills para IA, Motor de Divergência Radical, 5 Arquétipos Interativos Fora do Básico, Catálogo de Fontes Não-Saturadas, Detector de AI Slop (Geração 1 e 2 + Corte de 40%), Tokens e Templates** pronta para você apontar em qualquer projeto.
+Uma pasta autocontida de **5 Skills para IA, Guia de Detalhes Artesanais, 3 Moldes Limpos do Dia a Dia, Fontes Não-Saturadas, Detector de AI Slop, Tokens e Templates** pronta para você apontar em qualquer projeto.
+
+Feita para **frontends reais, simples e limpos** — fugindo tanto do **AI Slop** (gradientes roxos, bege+`Instrument Serif`, eyebrows `·`, cards de brinquedo) quanto de **exageros experimentais** que atrapalham o usuário.
 
 Compatível nativamente com **Antigravity (`GEMINI.md` + `.agents/skills/`)**, **Claude Code (`CLAUDE.md`)**, **Codex / Cursor (`AGENTS.md`)**, **Penpot (`tokens/flexoki.tokens.json`)**, **Tailwind CSS v4 + shadcn/ui** e **Playwright**.
 
 ---
 
-## Por que v3.0? (As 7 Causas Reais do "AI Slop")
-Pesquisas em fóruns de design (Reddit `r/UI_Design`, `r/webdesign`, Hacker News, X e `uxdesign.cc`) mostram que **trocar cor e fonte nunca tira a cara de IA sozinho**. O kit v3.0 ataca diretamente a raiz:
-
-1. **Fim do "Skin-Swapping":** substitui o molde único por **4 arquétipos estruturalmente opostos** ([`molds/structural-archetypes.mold.md`](./molds/structural-archetypes.mold.md) e [`molds/structural-archetypes.html`](./molds/structural-archetypes.html)).
-2. **Fim do AI Slop Geração 2 (*"Claude Beige + Instrument Serif"*):** remove a monocultura bege + `Instrument Serif` em itálico e oferece fontes menos saturadas (`Schibsted Grotesk`, `STIX Two Text`, `Onest`, `Switzer`, `Archivo`, `Spectral`, `Figtree`, `Fragment Mono`).
-3. **Fim da Tela 100% CSS-Only:** exige uma âncora visual real (fotografia, arte sob medida, vídeo ou ferramenta funcional viva) — zero "card KPI de brinquedo com 4 barrinhas".
-4. **Fim dos Cacoetes Textuais de IA:** proíbe eyebrows com middle dot (`CATEGORIA · V2.4`), frases *"X, não Y"*, status dots falsos e `⌘K` decorativo.
-5. **Corte Obrigatório de 40% + Slop Detector (12 Sinais / 0–24):** antes de entregar, a IA remove 40% da decoração excedente e precisa pontuar `<= 4/24` no Teste de Turing de Design.
+## O Que Faz a Diferença Aqui (Sem Complicar o Layout)
+Em vez de layouts malucos, o kit ensina a IA a caprichar nos **8 detalhes silenciosos** que dão acabamento humano ([`references/artisanal-craft-details.md`](./references/artisanal-craft-details.md)):
+1. **Raios aninhados matematicamente** (`outerRadius = innerRadius + padding`)
+2. **Luz sutil no topo dos botões** (`inset 0 1px 0`) + clique tátil discreto (`scale(0.985)`)
+3. **Sombras em 3 camadas suaves** (anel + contato + ambiente) em vez de `shadow-lg` genérico
+4. **Hierarquia calma em 2 degraus** com divisores finos de `1px` no lugar de cards empilhados
+5. **Tipografia limpa e não saturada** (`Onest`, `Figtree`, `Switzer`, `Schibsted Grotesk`, `Public Sans`, `Newsreader`)
+6. **Texto humano e direto** (zero eyebrows com `·`, zero *"X, não Y"*, zero jargão de LLM)
+7. **Corte de 30–40% do excesso** (sem status dots falsos, sem `⌘K` fake, sem badges sobrando)
+8. **Micro-interações rápidas (`100–220ms`)** no padrão Emil Kowalski
 
 ---
 
-## Abra no Navegador para Testar os 5 Arquétipos Divergentes ao Vivo
-- **5 Arquétipos Fora do Básico (todos interativos):** abra [`molds/structural-archetypes.html`](./molds/structural-archetypes.html)
-  1. **01 — Pôster Cinético + Trilho Vertical:** tipografia variável `12vw` reagindo ao cursor + navegação vertical `writing-mode: vertical-rl` + retícula halftone.
-  2. **02 — Mesa Espacial Arrastável:** prancheta sem scroll com objetos físicos arrastáveis, empilháveis e dock inferior estilo OS.
-  3. **03 — Hardware Tátil (Dieter Rams / Teenage Engineering):** chassi físico com dial rotativo giratório, chaves mecânicas clicáveis e visor OLED em tempo real.
-  4. **04 — Jornal Broadsheet com Marginalia:** masthead de jornal, capitular gigante, colunas com fios verticais e calha externa de notas.
-  5. **05 — Arquivo Hipertexto Brutalista:** zero cantos arredondados, seleção invertida em amarelo-ácido e navegação real por teclado (`J`/`K`) em `0ms`.
-- **Referência Flexoki 2.0 + Curvas Motion (para docs/leitura):** abra [`molds/component-showcase.html`](./molds/component-showcase.html)
+## Abra no Navegador para Ver o Acabamento Artesanal
+- **3 Telas Reais do Dia a Dia (Light & Dark):** abra [`molds/artisanal-showcase.html`](./molds/artisanal-showcase.html)
+  1. **Produto Limpo** — Landing enxuta com peça interativa real e colunas sem caixas pesadas
+  2. **App & Preferências** — Sidebar serena, busca real e switches táteis com raios aninhados
+  3. **Leitura & Docs** — Coluna de `62ch` com tipografia calma e zero poluição
+- **Paleta Flexoki 2.0 + Curvas Motion (para leitura/docs):** abra [`molds/component-showcase.html`](./molds/component-showcase.html)
 
 ---
 
@@ -33,40 +35,40 @@ Pesquisas em fóruns de design (Reddit `r/UI_Design`, `r/webdesign`, Hacker News
 ```text
 frontend-design-studio-kit/
 ├── README.md                              # Este guia
-├── AGENTS.md / GEMINI.md / CLAUDE.md      # Fluxo obrigatório em 4 fases
+├── AGENTS.md / GEMINI.md / CLAUDE.md      # Fluxo artesanal em 4 fases
 │
 ├── .agents/skills/                        # 5 Skills modulares (Agent Skills)
-│   ├── design-system-architect/SKILL.md   # Estrutura + Mídia Real + Risco Autoral antes de codar
-│   ├── anti-slop-taste/SKILL.md           # Contenção visual, espaço negativo e copy sem cacoete LLM
-│   ├── motion-craft/SKILL.md              # Curvas Emil Kowalski (<300ms, GPU-only)
-│   ├── slop-detector/SKILL.md             # 12 sinais (Gen-1 & Gen-2) + Corte de 40% obrigatório
+│   ├── design-system-architect/SKILL.md   # Arquitetura calma + detalhes táteis antes de codar
+│   ├── anti-slop-taste/SKILL.md           # Contenção visual e copy humana
+│   ├── motion-craft/SKILL.md              # Curvas Emil Kowalski (<220ms, GPU-only)
+│   ├── slop-detector/SKILL.md             # Detector de estigma de IA (0–20) + corte de excesso
 │   └── ui-quality-audit/SKILL.md          # Auditoria 62 regras (P0–P3) + Playwright
 │
 ├── molds/
-│   ├── structural-archetypes.mold.md      # 5 arquétipos divergentes (Pôster Cinético, Mesa Arrastável, Hardware, Jornal, Comando J/K)
-│   ├── structural-archetypes.html         # Demo interativa dos 5 arquétipos fora do básico
-│   ├── dashboard-analytics.mold.md        # Blueprint para apps/dashboards densos reais
+│   ├── artisanal-patterns.mold.md         # 3 moldes limpos do dia a dia (Produto, App, Leitura)
+│   ├── artisanal-showcase.html            # Demo interativa Light/Dark das 3 telas artesanais
+│   ├── dashboard-analytics.mold.md        # Blueprint para dashboards/painéis densos
 │   ├── micro-interactions.mold.tsx        # Componentes React + Motion + Sonner
-│   └── component-showcase.html            # Paleta Flexoki 2.0 + laboratório de curvas Motion
+│   └── component-showcase.html            # Paleta Flexoki 2.0 + curvas Motion
 │
 ├── tokens/
-│   ├── identities.css                     # 5 direções de materialidade e tipografia não-saturada
+│   ├── identities.css                     # 5 direções limpas de cor e tipografia
 │   ├── flexoki.css / flexoki.tokens.json  # Flexoki 2.0 completo + W3C JSON (Penpot/Figma)
 │   ├── tailwind-v4-theme.css              # Bloco @theme Tailwind v4
 │   └── motion-tokens.ts                   # Constantes TypeScript (Motion / CSS)
 │
 ├── templates/
-│   ├── project-brief.template.md          # Briefing exigindo Arquétipo + Mídia Real + Risco Autoral
-│   ├── design-spec.template.md            # Spec pré-código com plano de subtração
+│   ├── project-brief.template.md          # Briefing enxuto
+│   ├── design-spec.template.md            # Spec pré-código
 │   ├── globals-shadcn-flexoki.css         # globals.css shadcn/ui + Tailwind v4
 │   ├── ui-audit-report.template.md        # Relatório P0–P3
 │   └── playwright-visual-check.spec.ts    # Validação automatizada Desktop/Mobile
 │
 └── references/
-    ├── divergence-techniques.md           # Motor de Divergência Radical (quebra os 5 reflexos de site básico)
-    ├── ai-slop-anatomy.md                 # Os 7 motivos reais do AI Slop (Reddit, HN, X, uxdesign.cc)
-    ├── visual-identities-catalog.md       # Direções visuais + biblioteca de fontes não-saturadas
+    ├── artisanal-craft-details.md         # Os 8 detalhes silenciosos de acabamento artesanal
+    ├── ai-slop-anatomy.md                 # Os 7 motivos reais do AI Slop (fóruns & designers)
+    ├── visual-identities-catalog.md       # Direções visuais + fontes não-saturadas
     ├── stack-17-repos.md                  # Os 17 repositórios open-source + comandos
     ├── anti-slop-color-swap.md            # Tabela de troca Flexoki 2.0
-    └── audit-checklist-62.md              # Checklist consolidado de 62 regras (Gen-1 & Gen-2)
+    └── audit-checklist-62.md              # Checklist consolidado de 62 regras
 ```

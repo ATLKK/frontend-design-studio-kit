@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Base Artesanal & Simples — 3 Telas Reais sem Cara de IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fragment+Mono&family=Newsreader:wght@400;500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FCFCFB;
+      --bg-subtle: #F4F4F1;
+      --surface: #FFFFFF;
+      --border: rgba(20, 20, 19, 0.09);
+      --border-strong: rgba(20, 20, 19, 0.16);
+      --tx: #171715;
+      --tx-2: #62615C;
+      --tx-3: #8F8E88;
+      --btn-bg: #1B1B19;
+      --btn-fg: #FCFCFB;
+      --btn-ring: #0E0E0D;
+      --accent: #1F5B48;
+      --accent-soft: #E9F2EE;
+      --shadow-surface:
+        0 0 0 1px rgba(20, 20, 19, 0.06),
+        0 1px 2px rgba(20, 20, 19, 0.04),
+        0 8px 20px -6px rgba(20, 20, 19, 0.07);
+      --shadow-btn:
+        inset 0 1px 0 rgba(255, 255, 255, 0.16),
+        0 1px 2px rgba(0, 0, 0, 0.16);
+      --ease: cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    [data-theme="dark"] {
+      --bg: #111112;
+      --bg-subtle: #171719;
+      --surface: #1B1B1E;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --tx: #EEEEEB;
+      --tx-2: #98989E;
+      --tx-3: #636369;
+      --btn-bg: #F2F2EE;
+      --btn-fg: #111112;
+      --btn-ring: #FFFFFF;
+      --accent: #52B794;
+      --accent-soft: rgba(82, 183, 148, 0.12);
+      --shadow-surface:
+        inset 0 1px 0 rgba(255, 255, 255, 0.05),
+        0 0 0 1px rgba(255, 255, 255, 0.07),
+        0 12px 28px -8px rgba(0, 0, 0, 0.55);
+      --shadow-btn:
+        inset 0 1px 0 rgba(255, 255, 255, 0.5),
+        0 1px 2px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--tx);
+      font-family: "Figtree", system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 180ms var(--ease), color 180ms var(--ease);
+    }
+    .mono { font-family: "Fragment Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* Top demo switcher — calm and minimal */
+    .top-switch {
+      position: sticky; top: 0; z-index: 40;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .top-switch-inner {
+      max-width: 1040px; margin: 0 auto; padding: 10px 24px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .seg {
+      display: inline-flex; padding: 3px; border-radius: 10px;
+      background: var(--bg-subtle); border: 1px solid var(--border);
+      gap: 2px;
+    }
+    .seg button {
+      /* Nested radius: 10px outer - 3px padding = 7px inner */
+      border: none; background: transparent; color: var(--tx-2);
+      padding: 6px 12px; border-radius: 7px; font: inherit; font-size: 13px; font-weight: 500;
+      cursor: pointer; transition: color 140ms ease, background-color 140ms ease, box-shadow 140ms ease;
+    }
+    .seg button:hover { color: var(--tx); }
+    .seg button.active {
+      background: var(--surface); color: var(--tx);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.08), 0 0 0 1px var(--border);
+    }
+
+    /* Tactile Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      height: 38px; padding: 0 16px; border-radius: 8px;
+      font: inherit; font-size: 14px; font-weight: 500; cursor: pointer;
+      transition: transform 100ms var(--ease), opacity 140ms ease, border-color 140ms ease, background-color 140ms ease;
+    }
+    .btn:active { transform: scale(0.982); }
+    .btn-primary {
+      background: var(--btn-bg); color: var(--btn-fg);
+      border: 1px solid var(--btn-ring);
+      box-shadow: var(--shadow-btn);
+    }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-ghost {
+      background: var(--surface); color: var(--tx);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 1px 1px rgba(0,0,0,0.03);
+    }
+    .btn-ghost:hover { background: var(--bg-subtle); }
+
+    .view { display: none; }
+    .view.active { display: block; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+    /* =========================================================================
+       01. CLEAN ARTISANAL PRODUCT LANDING
+       ========================================================================= */
+    .lp-wrap { padding: 64px 0 96px; }
+    .lp-hero { max-width: 680px; }
+    .lp-hero h1 {
+      margin: 0; font-family: "Onest", system-ui, sans-serif;
+      font-size: clamp(2.15rem, 4.4vw, 3.25rem);
+      font-weight: 500; line-height: 1.1; letter-spacing: -0.032em;
+      text-wrap: balance;
+    }
+    .lp-hero p {
+      margin: 18px 0 0; max-width: 52ch; font-size: 16.5px; line-height: 1.6; color: var(--tx-2);
+    }
+    .lp-actions { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+    .link-quiet {
+      color: var(--tx-2); text-decoration: none; font-size: 14px; font-weight: 500;
+      border-bottom: 1px solid var(--border-strong); padding-bottom: 2px;
+      transition: color 140ms ease, border-color 140ms ease;
+    }
+    .link-quiet:hover { color: var(--tx); border-color: var(--tx); }
+
+    /* Real interactive product slice (no toy KPI bars!) */
+    .product-frame {
+      margin-top: 52px;
+      background: var(--bg-subtle);
+      padding: 8px;
+      /* Outer radius 16px = 8px padding + 8px inner panel */
+      border-radius: 16px;
+      box-shadow: var(--shadow-surface);
+    }
+    .product-inner {
+      background: var(--surface);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+    .pf-bar {
+      padding: 12px 16px; border-bottom: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      font-size: 13px;
+    }
+    .pf-row {
+      display: grid; grid-template-columns: 1fr 130px 110px 96px; gap: 12px; align-items: center;
+      padding: 13px 16px; border-bottom: 1px solid var(--border); font-size: 14px;
+      transition: background-color 120ms ease;
+    }
+    .pf-row:last-child { border-bottom: none; }
+    .pf-row:hover { background: var(--bg-subtle); }
+    @media (max-width: 680px) { .pf-row { grid-template-columns: 1fr auto; } .pf-hide { display: none; } }
+    .tag-soft {
+      display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 6px;
+      font-size: 12px; font-weight: 500;
+      background: var(--accent-soft); color: var(--accent);
+    }
+    .tag-muted {
+      display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 6px;
+      font-size: 12px; font-weight: 500;
+      background: var(--bg-subtle); color: var(--tx-2);
+    }
+
+    /* Clean borderless feature columns separated only by thin hairline */
+    .lp-pillars {
+      margin-top: 72px; padding-top: 36px; border-top: 1px solid var(--border);
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px;
+    }
+    @media (max-width: 760px) { .lp-pillars { grid-template-columns: 1fr; gap: 28px; } }
+    .lp-pillars h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
+    .lp-pillars p { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--tx-2); }
+
+    /* =========================================================================
+       02. CLEAN APP / SETTINGS & WORKING LIST
+       ========================================================================= */
+    .app-wrap { padding: 36px 0 80px; }
+    .app-shell {
+      display: grid; grid-template-columns: 216px 1fr; gap: 36px; align-items: start;
+    }
+    @media (max-width: 760px) { .app-shell { grid-template-columns: 1fr; gap: 24px; } }
+    .app-nav { display: flex; flex-direction: column; gap: 2px; }
+    .app-nav-label { font-size: 12px; font-weight: 500; color: var(--tx-3); padding: 8px 10px 6px; }
+    .app-nav button {
+      border: none; background: transparent; color: var(--tx-2); text-align: left;
+      padding: 8px 10px; border-radius: 7px; font: inherit; font-size: 14px; font-weight: 500;
+      cursor: pointer; display: flex; justify-content: space-between;
+      transition: background-color 120ms ease, color 120ms ease;
+    }
+    .app-nav button:hover { background: var(--bg-subtle); color: var(--tx); }
+    .app-nav button.active { background: var(--bg-subtle); color: var(--tx); }
+
+    .app-header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+      padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+    .app-header h2 { margin: 0; font-family: "Onest", sans-serif; font-size: 20px; font-weight: 500; letter-spacing: -0.02em; }
+    .search-input {
+      height: 36px; padding: 0 12px; border-radius: 8px; width: 240px; max-width: 100%;
+      background: var(--surface); color: var(--tx); border: 1px solid var(--border-strong);
+      font: inherit; font-size: 13.5px;
+      box-shadow: inset 0 1px 2px rgba(0,0,0,0.03);
+    }
+    .search-input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+
+    .setting-list { margin-top: 8px; }
+    .setting-row {
+      display: flex; justify-content: space-between; align-items: center; gap: 20px;
+      padding: 16px 0; border-bottom: 1px solid var(--border);
+    }
+    .setting-title { font-size: 14.5px; font-weight: 500; }
+    .setting-desc { font-size: 13.5px; color: var(--tx-2); margin-top: 2px; }
+
+    /* Tactile switch */
+    .switch {
+      width: 40px; height: 22px; border-radius: 999px; border: 1px solid var(--border-strong);
+      background: var(--bg-subtle); padding: 2px; cursor: pointer; flex-shrink: 0;
+      display: inline-flex; align-items: center;
+      transition: background-color 160ms var(--ease), border-color 160ms var(--ease);
+    }
+    .switch-thumb {
+      width: 16px; height: 16px; border-radius: 999px; background: var(--surface);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+      transition: transform 160ms var(--ease);
+    }
+    .switch[aria-checked="true"] { background: var(--accent); border-color: var(--accent); }
+    .switch[aria-checked="true"] .switch-thumb { transform: translateX(18px); background: #FFFFFF; }
+
+    /* =========================================================================
+       03. CALM EDITORIAL / READING & NOTES
+       ========================================================================= */
+    .ed-wrap { padding: 64px 0 96px; }
+    .ed-grid {
+      display: grid; grid-template-columns: minmax(0, 62ch) 220px; gap: 72px; align-items: start;
+    }
+    @media (max-width: 860px) { .ed-grid { grid-template-columns: 1fr; gap: 36px; } }
+    .ed-article h1 {
+      margin: 0; font-family: "Newsreader", Georgia, serif;
+      font-size: clamp(2rem, 3.8vw, 2.75rem); font-weight: 400;
+      line-height: 1.14; letter-spacing: -0.02em;
+    }
+    .ed-date { margin-top: 12px; font-size: 13.5px; color: var(--tx-3); }
+    .ed-article p {
+      margin: 22px 0 0; font-size: 16.5px; line-height: 1.7; color: var(--tx);
+    }
+    .ed-article hr { border: none; border-top: 1px solid var(--border); margin: 36px 0; }
+    .ed-aside {
+      padding-top: 10px; border-top: 1px solid var(--border);
+      font-size: 13px; color: var(--tx-2); line-height: 1.55;
+    }
+    .ed-aside strong { display: block; color: var(--tx); font-weight: 500; margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <header class="top-switch">
+    <div class="top-switch-inner">
+      <div class="seg" role="tablist">
+        <button class="active" data-view="landing" type="button">1. Produto Limpo</button>
+        <button data-view="app" type="button">2. App & Preferências</button>
+        <button data-view="editorial" type="button">3. Leitura & Docs</button>
+      </div>
+      <button id="themeBtn" class="btn btn-ghost" style="height:34px; font-size:13px;" type="button">Modo escuro</button>
+    </div>
+  </header>
+
+  <!-- 1. CLEAN PRODUCT LANDING -->
+  <main id="v-landing" class="view active container lp-wrap">
+    <div class="lp-hero">
+      <h1>Concilie notas e extratos bancários sem abrir planilhas.</h1>
+      <p>
+        Conecte sua conta PJ, revise os lançamentos pendentes em uma lista limpa e envie o fechamento direto para a contabilidade.
+      </p>
+      <div class="lp-actions">
+        <button class="btn btn-primary" type="button" id="demoApproveBtn">Testar aprovação</button>
+        <a class="link-quiet" href="#v-landing" onclick="return false;">Ver como funciona</a>
+      </div>
+    </div>
+
+    <div class="product-frame">
+      <div class="product-inner">
+        <div class="pf-bar">
+          <strong style="font-weight:600;">Fechamento de novembro</strong>
+          <span class="mono" style="font-size:12px; color:var(--tx-2);" id="pfSummary">3 de 4 conciliados</span>
+        </div>
+        <div id="pfList"></div>
+      </div>
+    </div>
+
+    <div class="lp-pillars">
+      <div>
+        <h3>Importação automática</h3>
+        <p>Os arquivos OFX e extratos bancários entram organizados por data e fornecedor assim que o banco libera o retorno.</p>
+      </div>
+      <div>
+        <h3>Raios e bordas discretas</h3>
+        <p>Sem cards empilhados nem sombras pesadas: apenas uma hierarquia serena que não cansa depois de horas de uso.</p>
+      </div>
+      <div>
+        <h3>Exportação em um clique</h3>
+        <p>Gere o pacote mensal em CSV e PDF com os comprovantes anexados na ordem exata que seu contador pede.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- 2. CLEAN APP & SETTINGS -->
+  <section id="v-app" class="view container app-wrap">
+    <div class="app-shell">
+      <nav class="app-nav">
+        <div class="app-nav-label">Workspace</div>
+        <button class="active" data-cat="all" type="button"><span>Preferências</span><span class="tabular" style="color:var(--tx-3);">4</span></button>
+        <button data-cat="alerts" type="button"><span>Notificações</span><span class="tabular" style="color:var(--tx-3);">2</span></button>
+        <button data-cat="security" type="button"><span>Segurança</span><span class="tabular" style="color:var(--tx-3);">2</span></button>
+      </nav>
+      <div>
+        <div class="app-header">
+          <h2>Preferências da conta</h2>
+          <input id="prefSearch" class="search-input" type="search" placeholder="Filtrar opções..." />
+        </div>
+        <div class="setting-list" id="settingList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CALM EDITORIAL / DOCS -->
+  <section id="v-editorial" class="view container ed-wrap">
+    <div class="ed-grid">
+      <article class="ed-article">
+        <h1>Interfaces simples duram mais do que tendências visuais</h1>
+        <div class="ed-date">Atualizado em dezembro de 2026</div>
+        <p>
+          A maior parte das interfaces que parecem feitas por IA não falha por ser simples — falha por tentar parecer impressionante rápido demais. Excessos de badges, caixas dentro de caixas e textos cheios de adjetivos entregam falta de edição.
+        </p>
+        <p>
+          Quando retiramos o ruído e investimos atenção nos detalhes pequenos — como o raio aninhado entre um painel e seu botão interno, o peso correto do título e o tempo de resposta de 150ms num clique — uma página comum ganha calma e presença artesanal.
+        </p>
+        <hr />
+        <p style="color:var(--tx-2); font-size:15px;">
+          Use esta coluna de 62 caracteres como referência para documentação, termos, artigos e páginas explicativas.
+        </p>
+      </article>
+      <aside class="ed-aside">
+        <strong>Detalhes aplicados aqui</strong>
+        Largura de leitura limitada a 62ch, zero cards ao redor do texto, serifa clássica apenas no título e separadores de 1px quase imperceptíveis.
+      </aside>
+    </div>
+  </section>
+
+  <script>
+    // View tabs
+    const tabBtns = document.querySelectorAll(".seg button");
+    tabBtns.forEach((b) => {
+      b.addEventListener("click", () => {
+        const v = b.dataset.view;
+        tabBtns.forEach((x) => x.classList.toggle("active", x === b));
+        document.querySelectorAll(".view").forEach((el) => el.classList.toggle("active", el.id === `v-${v}`));
+      });
+    });
+
+    // Light / Dark toggle
+    const themeBtn = document.getElementById("themeBtn");
+    themeBtn.addEventListener("click", () => {
+      const dark = document.documentElement.getAttribute("data-theme") === "dark";
+      document.documentElement.setAttribute("data-theme", dark ? "light" : "dark");
+      themeBtn.textContent = dark ? "Modo escuro" : "Modo claro";
+    });
+
+    // 1. Product interactive ledger
+    const ITEMS = [
+      { name: "Estúdio Nexo Ltda", doc: "NF 8841", val: "R$ 18.400,00", ok: true },
+      { name: "Gráfica Meridiano", doc: "NF 8842", val: "R$ 6.250,00", ok: false },
+      { name: "Servidor Cloud BR", doc: "Fatura 119", val: "R$ 3.890,00", ok: true },
+      { name: "Contabilidade Duarte", doc: "NF 8845", val: "R$ 2.400,00", ok: true },
+    ];
+    function renderLedger() {
+      const list = document.getElementById("pfList");
+      const done = ITEMS.filter((i) => i.ok).length;
+      document.getElementById("pfSummary").textContent = `${done} de ${ITEMS.length} conciliados`;
+      list.innerHTML = "";
+      ITEMS.forEach((item) => {
+        const row = document.createElement("div");
+        row.className = "pf-row";
+        row.innerHTML = `
+          <div><div style="font-weight:500;">${item.name}</div><div class="mono" style="font-size:12px; color:var(--tx-3);">${item.doc}</div></div>
+          <div class="pf-hide"><span class="${item.ok ? "tag-soft" : "tag-muted"}">${item.ok ? "Conciliado" : "Pendente"}</span></div>
+          <div class="mono tabular" style="text-align:right; font-size:13.5px;">${item.val}</div>
+          <div style="text-align:right;"><button type="button" class="btn btn-ghost" style="height:30px; padding:0 10px; font-size:12.5px;">${item.ok ? "Reabrir" : "Aprovar"}</button></div>
+        `;
+        row.querySelector("button").addEventListener("click", () => { item.ok = !item.ok; renderLedger(); });
+        list.appendChild(row);
+      });
+    }
+    document.getElementById("demoApproveBtn").addEventListener("click", () => {
+      const pending = ITEMS.find((i) => !i.ok);
+      if (pending) pending.ok = true;
+      else ITEMS[1].ok = false;
+      renderLedger();
+    });
+
+    // 2. Clean settings list
+    const PREFS = [
+      { cat: "alerts", title: "Resumo semanal por e-mail", desc: "Envia às segundas-feiras às 8h apenas se houver pendências.", on: true },
+      { cat: "alerts", title: "Aviso de nota sem vínculo bancário", desc: "Notifica quando uma nota fica mais de 5 dias sem correspondência.", on: false },
+      { cat: "security", title: "Exigir aprovação dupla acima de R$ 10.000", desc: "Bloqueia pagamentos altos até um segundo sócio confirmar.", on: true },
+      { cat: "security", title: "Encerrar sessões inativas após 14 dias", desc: "Revoga automaticamente acessos antigos em outros navegadores.", on: true },
+    ];
+    let activeCat = "all";
+    let prefQuery = "";
+
+    function renderPrefs() {
+      const list = document.getElementById("settingList");
+      const visible = PREFS.filter((p) => {
+        if (activeCat !== "all" && p.cat !== activeCat) return false;
+        if (prefQuery && !(p.title + " " + p.desc).toLowerCase().includes(prefQuery)) return false;
+        return true;
+      });
+      list.innerHTML = "";
+      visible.forEach((p) => {
+        const row = document.createElement("div");
+        row.className = "setting-row";
+        row.innerHTML = `
+          <div><div class="setting-title">${p.title}</div><div class="setting-desc">${p.desc}</div></div>
+          <button type="button" role="switch" aria-checked="${p.on}" class="switch" aria-label="${p.title}">
+            <span class="switch-thumb"></span>
+          </button>
+        `;
+        row.querySelector("button").addEventListener("click", () => { p.on = !p.on; renderPrefs(); });
+        list.appendChild(row);
+      });
+    }
+    document.querySelectorAll(".app-nav button").forEach((b) => {
+      b.addEventListener("click", () => {
+        activeCat = b.dataset.cat;
+        document.querySelectorAll(".app-nav button").forEach((x) => x.classList.toggle("active", x === b));
+        renderPrefs();
+      });
+    });
+    document.getElementById("prefSearch").addEventListener("input", (e) => {
+      prefQuery = e.target.value.trim().toLowerCase();
+      renderPrefs();
+    });
+
+    renderLedger();
+    renderPrefs();
+  </script>
+</body>
+</html>

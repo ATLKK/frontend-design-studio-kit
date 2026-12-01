@@ -46,7 +46,7 @@ Cada vez que você pede para a IA *"deixar mais limpo / polido / profissional"* 
 
 ## As 4 Regras de Quebra Real
 
-1. **Estrutura antes de cor:** escolha um **arquétipo estrutural diferente** (`molds/structural-archetypes.mold.md`), nunca troque só skin CSS.
+1. **Simplicidade artesanal em vez de template engessado:** escolha um molde limpo em `molds/artisanal-patterns.mold.md` e aplique os 8 detalhes silenciosos de `references/artisanal-craft-details.md` (raios aninhados, luz no topo dos botões, sombra em 3 camadas, divisores finos).
 2. **Mídia real obrigatória em páginas de marca/marketing:** planeje fotografia real, ilustração autoral ou ferramenta viva real — nunca "card KPI de brinquedo com 4 barrinhas".
 3. **Corte de 40% (Subtração Ativa):** antes de entregar, delete pelo menos 40% da decoração que a IA inseriu por reflexo (eyebrows com `·`, badges sobrando, bordas redundantes, status dots falsos, métricas de preenchimento).
 4. **Preserve 1 escolha autoral de risco:** defina explicitamente no `DESIGN_SPEC.md` qual decisão foge da média estatística para aquele produto específico.

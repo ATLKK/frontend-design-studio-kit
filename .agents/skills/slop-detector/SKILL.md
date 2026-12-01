@@ -1,58 +1,41 @@
 ---
 name: slop-detector
 description: >-
-  Adversarial "Design Turing Test" v3.0 grounded in real designer critiques
-  (Reddit, Hacker News, X, uxdesign.cc). Catches Gen-1 AI slop, Gen-2 "Claude
-  Beige + Instrument Serif" monoculture, CSS-only void, skeleton skin-swapping,
-  overbuilding, and LLM micro-copy tells. Enforces a mandatory 40% subtraction
-  pass before any UI is presented.
+  Pragmatic "AI Stigma Detector" v5.0. Catches Gen-1 AI slop (purple/navy glow),
+  Gen-2 AI slop (beige + Instrument Serif italic + · eyebrows + toy KPI cards),
+  LLM copy clichés, AND over-engineered gimmicks. Enforces quiet artisanal
+  craft and a 30-40% chrome subtraction pass before delivery.
 ---
 
-# AI Slop Detector v3.0 — Design Turing Test & Subtraction Engine
+# AI Slop Detector v5.0 — Quiet Artisanal Check
 
-> **Core Truth:** Swapping colors or fonts on the same SaaS skeleton NEVER removes the AI feel. Humans spot AI UI in 0.5 seconds through **skeleton predictability, CSS-only emptiness, overbuilding, algorithmic "good taste" clichés, and LLM micro-copy**.
-
-Run this interrogation on EVERY UI draft before showing it to the user.
+> **Goal:** Make a clean, simple interface feel unmistakably **human and handcrafted** — never synthetic like an LLM template, and never needlessly complicated.
 
 ---
 
-## 1. The 12-Signal AI Slop Rubric (Score `0–2` each · Max `24`)
+## 1. The 10 Signals That Trigger the "Made by AI" Stigma (Score `0–2` · Max `20`)
 
-- **`0–4`:** Passes as intentional human design work.
-- **`5–8`:** Needs targeted subtraction and structural rework.
-- **`9+`:** **HARD REJECT.** Do not polish it — break the skeleton and redesign.
+- **`0–3`:** Calm, clean, handcrafted human feel. Ready to ship.
+- **`4–7`:** Needs a subtraction & craft polish pass (`references/artisanal-craft-details.md`).
+- **`8+`:** **REJECT & SIMPLIFY.** Strip clutter and fix the surface/copy tells.
 
-| # | Signal | Instant Tell (What Triggers `2 pts`) | Structural Fix |
+| # | AI Stigma Signal | What Gives It Away | Simple Artisanal Fix |
 | :-: | :--- | :--- | :--- |
-| **01** | **Gen-1 Slop** | Dark `#0F172A`, purple/indigo/cyan gradient, `✨` pill, 3 identical icon cards, fake "Jane Doe" quotes. | Delete completely; start from a real archetype (`molds/structural-archetypes.mold.md`). |
-| **02** | **Gen-2 "Claude Beige" Monoculture** | Warm beige/cream + `Instrument Serif` (especially 1 italicized word!) + thin `1px` borders + terracotta/black button used as default "taste". | Pick typography & palette grounded in the actual domain (`references/visual-identities-catalog.md`), NOT the indie-AI beige uniform. |
-| **03** | **Skeleton Skin-Swapping** | The classic 2-col hero (*eyebrow -> H1 -> 2-line sub -> 2 buttons* on left + lonely card on right + 4-col bar below), merely recolored. | Switch to a fundamentally different structural archetype: Full-Bleed Media, Zero-Card Typographic Index, Live Tool Canvas, or Broken Editorial Spread. |
-| **04** | **100% CSS-Only Void** | Zero photography, zero real artwork, zero rich interactive product — entire screen is flat CSS rectangles + Lucide stroke icons. | Anchor the page in real media (curated photography with real lighting/crop, bespoke SVG/canvas art, or an authentic working interface). |
-| **05** | **Toy / Fake Data Widgets** | 4 colored `<div>` rectangles pretending to be a bar chart, fake KPI card (`$84,210 +12.4%`) on a hero, or self-referential specs (`AAA Contrast`). | Remove toy widgets entirely. Either show real functional product UI or real visual media. |
-| **06** | **Overbuilding & Chrome Clutter** | Decorative `⌘K` pills, fake green dots (`● Online`), unnecessary category chips on every item, borders around every group. | **Run the 40% Subtraction Pass** (Section 2 below). |
-| **07** | **Cramped Vertical Rhythm** | Sections stacked with timid `48px–80px` padding so everything blurs together with equal visual weight. | Give major desktop sections genuine breathing room (`128px–180px` vertical rhythm) and clear focal pauses. |
-| **08** | **Middle-Dot Eyebrows (`·` / `•`)** | Uppercase monospace eyebrows with middle dots (`PRODUCT · V2.4`, `EDITION 01 · STUDIO`) stamped above headings. | Delete the eyebrow completely. Let the heading and composition speak directly. |
-| **09** | **LLM Copy Cadence** | Binary antithesis (*"in 11 minutes, not 3 days"*, *"clarity, not noise"*), em-dash overload, buzzwords (*"zero visual noise"*, *"streamline your workflow"*). | Rewrite like a real founder/editor: plain, concrete, unadorned facts and verbs. |
-| **10** | **Timid Scale or System Fallback** | Heading < `2.5×` body size, uniform weights everywhere, or judging a page while web fonts failed to load. | Establish bold typographic scale (`3.5×–6×` for display) using loaded, non-cliché fonts (`Switzer`, `Schibsted Grotesk`, `Spectral`, `Archivo`, `Figtree`, `Fraunces`). |
-| **11** | **Hyper-Symmetry & Zero Risk** | Every column equal width, every block identical height/padding, zero surprising focal point — "visual elevator music". | Commit to ONE deliberate, brand-specific structural risk (full-bleed edge crop, giant unboxed type, zero-card list, stark asymmetry). |
-| **12** | **Iteration-to-the-Mean Drift** | Repeated "make it cleaner" passes stripped out personality and drifted back into default shadcn/Tailwind cards. | Preserve the original structural risk and visual anchor across every revision. |
+| **01** | **Gen-1 Slop** | Dark `#0F172A`, purple/indigo/cyan gradient, `✨` pill, 3 symmetric icon-top cards. | Use a calm neutral canvas + 1 restrained functional accent + borderless hairline columns. |
+| **02** | **Gen-2 "Claude Beige" Costume** | Warm beige + `Instrument Serif` (1 italic word) + terracotta button used mechanically on every site. | Use clean modern neutrals (`#FCFCFB` / `#111112`) and crisp fonts (`Onest`, `Figtree`, `Switzer`, `Public Sans`). |
+| **03** | **Middle-Dot Eyebrows (`·` / `•`)** | Uppercase mono labels (`FINANCEIRO · V2.4`) stamped over every headline. | Delete the eyebrow. Let the headline stand cleanly on its own. |
+| **04** | **LLM Copy Cadence** | Binary *"X, não Y"* phrasing, em-dash overuse, buzzwords (*"zero ruído visual"*, *"escale seu fluxo"*). | Write plain, direct human sentences with real verbs and nouns. |
+| **05** | **Toy / Fake Widgets** | 4 colored rectangles pretending to be a chart or a fake hero KPI box (`$84,210 +12.4%`). | Show a simple, real interactive slice of the product (a clean list, real toggle, or real screenshot). |
+| **06** | **Fake Micro-Chrome & Clutter** | Decorative `⌘K` pills, fake `● Online` dots, category chips on every row, cards inside cards. | **Run the 30–40% Subtraction Pass** — remove every non-functional badge, border, and dot. |
+| **07** | **Flat Wireframe Controls** | Unfinished flat buttons, crude `shadow-lg`, or mismatched corner radii (`rounded-xl` outside `rounded-lg` inside). | Apply nested radii (`outer = inner + padding`), `1px` top highlight on buttons, and soft 3-layer shadows. |
+| **08** | **Timid Typography / Default `Inter`** | Flat default `Inter` with poor line-height, overly wide paragraphs (`> 75ch`), or missing `tabular-nums`. | Load a fresh clean font, tighten heading tracking (`-0.025em`), cap prose at `60–64ch`, use `tabular-nums`. |
+| **09** | **Sluggish or Showy Motion** | `ease-in` entrances, `> 300ms` transitions, or bouncy decorative animations on routine controls. | Keep UI feedback snappy (`100–220ms`, `cubic-bezier(0.23, 1, 0.32, 1)`). |
+| **10** | **Over-Engineered Gimmicks** | Experimental stunts (confusing nav, giant unreadable type, toy hardware) forced onto a normal app. | Keep structure simple and intuitive; let quiet material craft carry the personality. |
 
 ---
 
-## 2. Mandatory "40% Subtraction Pass" (Before Showing Anything)
-
-Before presenting ANY layout or code, explicitly execute and document 4 deletions:
-1. **Delete eyebrows:** Remove all uppercase mono `CATEGORY · V2` labels unless strictly functional (e.g. breadcrumb or real article date).
-2. **Delete redundant containers:** Remove outer borders/boxes from at least half the elements — use whitespace and alignment instead of cards.
-3. **Delete fake micro-chrome:** Strip decorative `⌘K` tags, fake `● Online` dots, redundant secondary buttons, and toy mini-charts.
-4. **Delete LLM filler copy:** Cut every sentence in half; replace every *"X, not Y"* or *"zero noise"* phrase with concrete reality.
-
----
-
-## 3. Private Output Gate (Required Before Delivery)
-
-Before responding to the user, verify internally:
-1. **Slop Score:** `__/24` (must be `<= 4/24`).
-2. **What I deleted in the 40% Subtraction Pass:** list the exact chrome removed.
-3. **What structural risk makes this NOT look like a template:** name the concrete non-average choice.
-4. **Media check:** Is the page anchored in real media/product substance rather than 100% CSS boxes?
+## 2. Mandatory Subtraction Pass (Before Finishing)
+1. Remove all `·` eyebrows and filler buzzwords.
+2. Delete unnecessary card borders where a `1px` divider or clean whitespace works better.
+3. Verify nested corner radii (`outer = inner + padding`) and tactile button finish (`inset 0 1px 0`).
+4. Confirm score is **`<= 3/20`**.

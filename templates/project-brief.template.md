@@ -7,14 +7,13 @@
 - **Quem usa e com que frequência:** `[ex.: Analistas financeiros todos os dias às 9h]`
 - **O que o usuário precisa ver nos primeiros 3 segundos:** `[ex.: Uma fotografia real do produto físico / A lista interativa de tarefas / Um vídeo curto de 8s]`
 
-## 2. Estrutura & Mídia (Decisão mais importante!)
-- **Arquétipo estrutural (`molds/structural-archetypes.mold.md`):**
-  - `[ ] A — História Full-Bleed (Fotografia/Arte ocupa 70–100% da primeira dobra)`
-  - `[ ] B — Índice Tipográfico Puro (Zero cards, zero sombras, linhas horizontais e respiro)`
-  - `[ ] C — Ferramenta Viva Direto na Dobra (Sem texto de venda; produto interativo imediato)`
-  - `[ ] D — Spread Editorial Quebrado (Assimetria real, mídia sangrando a borda, seções de 140–180px)`
-- **Ativo visual real (Obrigatório em páginas de marca):** `[Qual foto real, ilustração sob medida, vídeo ou interface real vai ancorar a página?]`
-- **Escolha autoral de risco (O que NÃO é "seguro/médio"):** `[ex.: Nenhum card com borda na página inteira / Título gigante de 96px sangrando a largura / Menu lateral fixo]`
+## 2. Molde Base & Acabamento Artesanal (`molds/artisanal-patterns.mold.md`)
+- **Tipo de tela:**
+  - `[ ] 01 — Página de Produto / Landing Limpa`
+  - `[ ] 02 — Tela de App / Painel & Configurações`
+  - `[ ] 03 — Página de Leitura / Documentação / Notas`
+- **Peça real do produto na primeira tela:** `[ex.: lista interativa real, formulário funcional, screenshot limpo ou foto real]`
+- **Cor de destaque única (máx 1):** `[ex.: verde floresta #1F5B48 / azul cobalto #0038FF / grafite monocromático]`
 
 ## 3. Direção Visual & Tipografia (`references/visual-identities-catalog.md`)
 - **Direção base:** `[editorial-ink | obsidian-tool | studio-raw | photo-dark | flexoki | custom]`

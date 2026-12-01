@@ -4,11 +4,13 @@
 
 ---
 
-## 1. Arquitetura (O que impede a cara de template)
-- **Arquétipo Estrutural escolhido:** `[Full-Bleed Media | Zero-Card Index | Tool-First Canvas | Broken Editorial Spread]`
-- **Por que NÃO usamos o esqueleto Hero-2-colunas + Card KPI:** `[justificativa concreta ligada ao produto]`
-- **1 Escolha Autoral de Risco:** `[decisão específica que foge da média estatística]`
-- **Ritmo vertical desktop:** `[ex.: 160px entre seções maiores em landing / 16px compacto em app]`
+## 1. Estrutura & Calma Visual
+- **Molde escolhido (`molds/artisanal-patterns.mold.md`):** `[01 Produto Limpo | 02 App & Painel | 03 Leitura & Docs]`
+- **Detalhes artesanais aplicados (`references/artisanal-craft-details.md`):**
+  - Raios aninhados: `outer = inner + padding` (ex.: `16px = 8px + 8px`)
+  - Botão primário com highlight interno `1px` no topo + `scale(0.985)`
+  - Sombra em 3 camadas no Light / borda translúcida + rim-light no Dark
+- **Sem exageros:** layout direto e intuitivo, sem truques experimentais que confundam o usuário.
 
 ## 2. Âncora de Mídia Real (Proibido 100% CSS-Only)
 - **Ativo visual principal:** `[Fotografia real com direção X / Ilustração SVG autoral Y / Workspace interativo real Z]`
@@ -32,5 +34,5 @@ O que **NÃO** existirá nesta interface:
 - [ ] Nenhum badge, status dot ou `⌘K` sem função real clicável
 
 ## 6. Critério de Aprovação Final
-- `slop-detector` (12 sinais): nota obrigatória **`<= 4/24`**
+- `slop-detector` (10 sinais): nota obrigatória **`<= 3/20`**
 - `ui-quality-audit`: zero `P0`/`P1`, Playwright passando com fontes reais carregadas

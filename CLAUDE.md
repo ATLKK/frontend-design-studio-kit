@@ -1,6 +1,6 @@
-# Claude Code Instructions — Frontend Design Studio Kit (v3.0)
+# Claude Code Instructions — Frontend Design Studio Kit (v5.0)
 
-Follow the Structure-First, Media-First, Subtraction-First workflow defined in [AGENTS.md](./AGENTS.md).
+Follow the Quiet Artisanal Craft workflow defined in [AGENTS.md](./AGENTS.md).
 
 ## Active Skills
 - `.agents/skills/design-system-architect/SKILL.md`
@@ -9,4 +9,4 @@ Follow the Structure-First, Media-First, Subtraction-First workflow defined in [
 - `.agents/skills/slop-detector/SKILL.md`
 - `.agents/skills/ui-quality-audit/SKILL.md`
 
-Never swap CSS skins on the same SaaS skeleton, never default to "Claude beige + Instrument Serif italic", always anchor pages in real media/product substance, execute the 40% subtraction pass, and score `<= 4/24` on `slop-detector`.
+Keep layouts clean, simple, and intuitive. Break the AI stigma through quiet artisanal details (`references/artisanal-craft-details.md`), honest copy, 30–40% chrome subtraction, and score `<= 3/20` on `slop-detector`.
