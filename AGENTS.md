@@ -1,48 +1,52 @@
-# Frontend Design Studio Kit — Universal AI Agent Instructions (v2.0)
+# Frontend Design Studio Kit — Universal AI Agent Instructions (v3.0)
 
-> **When a user points you to this folder and says "use these files as base" / "utilize como base esses arquivos", follow this 4-phase engineering & art-direction workflow strictly.**
+> **When a user points you to this folder and says "use these files as base" / "utilize como base esses arquivos", follow this Structure-First, Media-First, Subtraction-First workflow.**
 
 ---
 
-## Mandatory 4-Phase Anti-Slop Studio Workflow
+## Core Principle (Learned from Real Design Critiques)
+Swapping colors or fonts on the same template skeleton NEVER removes the AI feel. Humans spot AI UI in 0.5 seconds through **predictable SaaS skeletons, 100% CSS-only emptiness, overbuilding, Gen-2 "Claude Beige + Instrument Serif" clichés, and LLM micro-copy**.
 
-### Phase 1 — Choose Identity World & Architect Before Coding
-1. Read `.agents/skills/design-system-architect/SKILL.md` AND `references/visual-identities-catalog.md`.
-2. **Do NOT force one palette (not even Flexoki!) onto every project.** Pick the right visual identity world from `tokens/identities.css`:
-   - `swiss` (Swiss Print & Editorial — `Instrument Serif` + `Hanken Grotesk`, 0–2px corners, hairlines)
-   - `instrument` (Dark Precision — Linear/Raycast, `Geist`/`Satoshi`, obsidian + rim-light)
-   - `tactile` (Soft Consumer — Apple/Airbnb/Superhuman, `Bricolage Grotesque` + `DM Sans`, 3-layer shadows)
-   - `industrial` (Neo-Brutalist Hardware — Teenage Engineering, `Space Grotesk`, 1.5px rules, hard offset)
-   - `luxury` (Organic Boutique Serif — Aesop/Architecture, `Cormorant Garamond`, travertine, pills)
-   - `flexoki` (Warm Analog Ink — Notes/Docs/Reading, full Flexoki 2.0 in `tokens/flexoki.css`)
-3. Fill `templates/design-spec.template.md` (`DESIGN_SPEC.md`) committing to **real loaded web fonts** (Google Fonts / Fontshare — never system fallback sans or timid `18px` headings) BEFORE writing UI components.
+---
 
-### Phase 2 — Anti-Slop Taste & Layout Execution
+## Mandatory 4-Phase Workflow
+
+### Phase 1 — Structure & Real Media FIRST (`design-system-architect`)
+1. Read `.agents/skills/design-system-architect/SKILL.md` and `molds/structural-archetypes.mold.md`.
+2. Choose **1 of 4 structurally opposite archetypes** (NEVER skin-swap the generic 2-col hero + right KPI card skeleton):
+   - **A — Full-Bleed Media / Photographic Story** (real photography/visual owns 70–100% of viewport; zero cards)
+   - **B — Zero-Card Typographic Index** (zero rounded cards, zero shadows; bold type + 1px rules)
+   - **C — Tool-First Live Canvas** (zero marketing pitch; working interactive product immediately)
+   - **D — Broken Editorial Spread** (asymmetric grid, edge-bleeding media, `140–180px` desktop section breaks)
+3. Declare **1 Real Media Anchor** (photography, bespoke artwork, video, or working app — never 100% CSS boxes + Lucide icons) and **1 Deliberate Opinionated Risk** in `DESIGN_SPEC.md` (`templates/design-spec.template.md`).
+4. Pick non-saturated typography & materiality from `references/visual-identities-catalog.md` and `tokens/identities.css` (avoid `Inter` defaults AND avoid the `Instrument Serif` italic beige uniform). Use `tokens/flexoki.css` specifically for reading/docs/knowledge tools.
+
+### Phase 2 — Restraint & Copy Discipline (`anti-slop-taste`)
 1. Read `.agents/skills/anti-slop-taste/SKILL.md` and `references/ai-slop-anatomy.md`.
-2. Ban **BOTH** generations of AI slop (and Dribbble template clichés):
-   - **Gen-1 Slop:** purple/indigo gradients on `#0F172A`, `✨ Powered by AI` pills, 3 symmetric icon cards, fake testimonials.
-   - **Gen-2 Slop:** generic cream + terracotta + uppercase mono `V2.4` eyebrow + timid title + 2 standard buttons + fake KPI card with 4 colored rectangular toy bars.
-3. Anchor every hero/page with **real product substance** (detailed interactive rows/tables, real photography, bespoke diagrams, or live controls).
+2. Enforce hard bans:
+   - NO Gen-1 slop (`#0F172A` + purple/cyan glow, `✨` pills, 3 symmetric icon cards).
+   - NO Gen-2 slop (*Claude beige + Instrument Serif italic + terracotta button + toy 4-bar KPI card*).
+   - NO middle-dot eyebrows (`CATEGORY · V2.4`).
+   - NO binary LLM copy (*"X, not Y"*, *"zero visual noise"*, *"streamline your workflow"*).
+   - NO fake micro-chrome (non-functional `⌘K`, decorative `● Online` dots).
+3. On revision requests ("make it cleaner"), **preserve the original structural risk** — never drift back to default Tailwind/shadcn cards.
 
-### Phase 3 — Motion & Micro-Interaction Craft
-1. Read `.agents/skills/motion-craft/SKILL.md` and import from `tokens/motion-tokens.ts` (or `molds/micro-interactions.mold.tsx`).
-2. Keep everyday UI transitions `< 300ms`, use `cubic-bezier(0.23, 1, 0.32, 1)`, never use `ease-in` on entrances, animate GPU properties only (`transform`, `opacity`), and respect `prefers-reduced-motion`.
+### Phase 3 — Motion Craft (`motion-craft`)
+1. Read `.agents/skills/motion-craft/SKILL.md` and import `tokens/motion-tokens.ts`.
+2. Keep UI transitions `< 300ms`, use `cubic-bezier(0.23, 1, 0.32, 1)`, never use `ease-in` on entrances, animate GPU-only properties (`transform`, `opacity`), and respect `prefers-reduced-motion`.
 
-### Phase 4 — Adversarial Design Turing Test & Browser Audit
-1. **Run `.agents/skills/slop-detector/SKILL.md` FIRST:** Score the interface on the 10 AI-Slop Signals (`0–20`). If score `>= 8`, **reject and redesign** before presenting to the user. Target `<= 3/20`.
-2. **Run `.agents/skills/ui-quality-audit/SKILL.md`:** Audit against `references/audit-checklist-62.md` (`P0–P3`) and verify visually in a real browser (`templates/playwright-visual-check.spec.ts`) at Desktop (`1440×900`) and Mobile (`390×844`) with real web fonts loaded.
+### Phase 4 — 40% Subtraction Pass, Slop Detector & Browser Audit
+1. **Run `.agents/skills/slop-detector/SKILL.md`:**
+   - Execute the mandatory **40% Subtraction Pass** (strip redundant borders, eyebrows, badges, fake chrome, and filler sentences).
+   - Score all 12 AI-Slop Signals (`0–24`). **Target `<= 4/24`**. If `>= 9`, reject and redesign the structure.
+2. **Run `.agents/skills/ui-quality-audit/SKILL.md`:** Check `references/audit-checklist-62.md` (`P0–P3`) and verify visually in a real browser (`templates/playwright-visual-check.spec.ts`) with real web fonts loaded.
 
 ---
 
 ## Quick File Map
 
-- **Skills (`.agents/skills/`):**
-  - `design-system-architect` (Design Spec + 6 Visual Identities + Typography)
-  - `anti-slop-taste` (Taste Dials + Anti-Slop composition rules)
-  - `motion-craft` (Emil Kowalski easing curves & `<300ms` timing)
-  - `slop-detector` (Adversarial Design Turing Test catching Gen-1 & Gen-2 AI slop)
-  - `ui-quality-audit` (62-rule P0–P3 audit + Playwright verification)
-- **Tokens (`tokens/`):** `identities.css` (6 worlds), `flexoki.css`, `flexoki.tokens.json`, `tailwind-v4-theme.css`, `motion-tokens.ts`
+- **Skills (`.agents/skills/`):** `design-system-architect`, `anti-slop-taste`, `motion-craft`, `slop-detector`, `ui-quality-audit`
+- **Molds (`molds/`):** `structural-archetypes.mold.md`, `structural-archetypes.html` (4 live opposite architectures), `dashboard-analytics.mold.md`, `micro-interactions.mold.tsx`, `component-showcase.html`
+- **Tokens (`tokens/`):** `identities.css` (5 non-saturated materiality directions), `flexoki.css`, `flexoki.tokens.json`, `tailwind-v4-theme.css`, `motion-tokens.ts`
 - **Templates (`templates/`):** `project-brief.template.md`, `design-spec.template.md`, `globals-shadcn-flexoki.css`, `ui-audit-report.template.md`, `playwright-visual-check.spec.ts`
-- **Molds (`molds/`):** `identities-playground.html`, `landing-editorial.mold.md`, `dashboard-analytics.mold.md`, `micro-interactions.mold.tsx`, `component-showcase.html`
-- **References (`references/`):** `visual-identities-catalog.md`, `ai-slop-anatomy.md`, `stack-17-repos.md`, `anti-slop-color-swap.md`, `audit-checklist-62.md`
+- **References (`references/`):** `ai-slop-anatomy.md`, `visual-identities-catalog.md`, `stack-17-repos.md`, `anti-slop-color-swap.md`, `audit-checklist-62.md`

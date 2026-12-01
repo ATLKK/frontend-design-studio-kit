@@ -1,13 +1,12 @@
 /* ==========================================================================
-   Tailwind CSS v4 @theme Configuration — Flexoki 2.0 + Motion Craft
-   Drop into your `src/app/globals.css` or `src/index.css`
+   Tailwind CSS v4 @theme Configuration — Semantic Tokens + Motion Craft
+   Swap `@import "./identities.css"` or `@import "./flexoki.css"` per project.
    ========================================================================== */
 
 @import "tailwindcss";
 @import "./flexoki.css";
 
 @theme inline {
-  /* Semantic UI Colors */
   --color-canvas: var(--bg);
   --color-surface: var(--bg-2);
   --color-border-subtle: var(--ui);
@@ -24,31 +23,19 @@
 
   --color-link: var(--link);
   --color-success: var(--success);
-  --color-success-soft: var(--success-soft);
   --color-warning: var(--warning);
-  --color-warning-soft: var(--warning-soft);
   --color-danger: var(--danger);
-  --color-danger-soft: var(--danger-soft);
   --color-info: var(--info);
-  --color-info-soft: var(--info-soft);
-  --color-syntax: var(--syntax-const);
-  --color-series-alt: var(--series-alt);
 
-  /* Typography Stacks (Swap Display font per project Taste Brief) */
-  --font-display: "Instrument Serif", "Newsreader", Georgia, serif;
-  --font-sans: "Plus Jakarta Sans", "IBM Plex Sans", system-ui, -apple-system, sans-serif;
-  --font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+  /* Non-saturated default font stacks (override per DESIGN_SPEC.md) */
+  --font-display: "Schibsted Grotesk", "Onest", system-ui, sans-serif;
+  --font-sans: "Figtree", "Public Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Fragment Mono", "IBM Plex Mono", ui-monospace, monospace;
 
   /* Emil Kowalski Easing Tokens */
   --ease-ui-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-ui-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
-
-  /* Radii Discipline */
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
-  --radius-xl: 20px;
 }
 
 @layer base {
@@ -61,7 +48,6 @@
     text-rendering: optimizeLegibility;
   }
 
-  /* Respect user accessibility preferences */
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
       animation-duration: 0.01ms !important;

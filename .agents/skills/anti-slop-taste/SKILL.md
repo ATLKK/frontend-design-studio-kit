@@ -1,80 +1,52 @@
 ---
 name: anti-slop-taste
 description: >-
-  Enforce commercial design-agency taste, art direction, layout variance, and
-  typography discipline so AI-generated UI never looks like generic "AI slop".
-  Inspired by Taste Skill (Leonxlnx/taste-skill). Activate during UI layout,
-  copywriting, hero sections, component composition, and styling.
+  Enforce real human editorial restraint, genuine whitespace, non-formulaic
+  copy, and authentic layout pacing. Prevents overbuilding, symmetric laziness,
+  default shadcn/Tailwind look, and both Gen-1 and Gen-2 AI slop. Activate
+  during layout, copywriting, and styling.
 ---
 
-# Anti-Slop Taste Skill
+# Anti-Slop Taste Skill (v3.0 — Restraint & Specificity)
 
-> **Goal:** Eliminate every visual tell that screams "an LLM generated this in 10 seconds". Build interfaces with deliberate art direction, hierarchy, and restraint.
-
----
-
-## 1. Taste Dials (Set Per Project)
-
-Before designing any page, pick explicit values (1–10) for these three dials:
-
-- **`DESIGN_VARIANCE` (default: 6)**
-  - `1–3` (Enterprise/Admin): Clean predictable grids, scannable tables, minimal asymmetry.
-  - `4–7` (Modern SaaS/Product): Asymmetric hero, bento/editorial sections, intentional white space.
-  - `8–10` (Editorial/Brand/Portfolio): Bold typographic scale, split screens, magazine pacing, unexpected grid rhythms.
-- **`MOTION_INTENSITY` (default: 4)**
-  - `1–3`: Strictly functional state transitions only (hover, focus, modal enter/exit).
-  - `4–6`: Crisp micro-interactions, shared `layoutId` active tabs, subtle scroll reveals.
-  - `7–10`: Expressive hero choreography and interactive demos (still respecting `prefers-reduced-motion` and `< 300ms` UI controls).
-- **`VISUAL_DENSITY` (default: 5)**
-  - `1–3`: Airy editorial breathing room (`py-24` sections, wide margins, 1 focal point per viewport).
-  - `4–6`: Balanced SaaS clarity (`p-5`/`p-6` cards, clear 8px spacing scale).
-  - `7–10`: Information-dense pro tools (Linear/Bloomberg style: compact `12px–14px` data rows, tabular numbers, hairline borders).
+> **Principle:** Human craft is defined more by **what you leave out** than by what you cram onto the screen.
 
 ---
 
-## 2. Hard Bans — Zero "AI Slop" Tropes
+## 1. Taste Dials (Set Explicitly Per Project)
 
-NEVER output any of the following clichés unless explicitly requested by the user:
-
-1. **Color Clichés:**
-   - NO purple-to-blue (`#6366F1` -> `#A855F7` -> `#06B6D4`) glowing gradients on dark navy `#0F172A`.
-   - NO neon glow borders around every card.
-   - NO pure `#FFFFFF` glaring backgrounds or `#000000` harsh black text — use Flexoki `Paper #FFFCF0` and `Black #100F0F`.
-   - Follow `references/anti-slop-color-swap.md` for every semantic color.
-2. **Layout Clichés:**
-   - NO cookie-cutter formula: *Centered Hero + Floating Pill Badge ("✨ Powered by AI") + 3 Identical Icon-Top Feature Cards + Fake Logo Cloud + Centered CTA Box*.
-   - NO "cards inside cards inside cards" (nested bordered boxes). Max 1 level of card containment; use spacing, hairline dividers (`1px solid var(--ui)`), and typography for inner hierarchy.
-   - NO symmetric 3-column walls of identical 2-sentence filler cards when an asymmetric 2-column split, interactive preview, or structured table tells the story better.
-3. **Copy & Asset Clichés:**
-   - NO fake testimonials from *"Jane Doe, CEO at TechCorp"* or *"John Smith, Acme Inc."*
-   - NO buzzword soup (*"Revolutionize your workflow with next-gen AI synergy"*). Write crisp, concrete, human product copy.
-   - NO emoji bullets (`🚀`, `✨`, `🔥`) in UI headings or feature cards — use **Lucide** icons with consistent `strokeWidth={1.75}`.
+- **`STRUCTURAL_BOLDNESS` (1–10):**
+  - `1–3` (Dense Pro Software): Calm, predictable utility grids (tables, sidebars, fast keyboard flows).
+  - `4–7` (Modern Brand / SaaS): Clear asymmetry, varied section pacing, strong focal anchor.
+  - `8–10` (Editorial / Studio / Cultural): Edge-bleeding media, oversized unboxed typography, zero-card composition.
+- **`WHITESPACE_GENEROSITY` (1–10):**
+  - `1–3` (Pro Dashboard): Compact `12–16px` gaps, high information density.
+  - `4–6` (Balanced Product): `96–128px` between major sections.
+  - `7–10` (Editorial / Brand): `140–200px` desktop vertical breaks; whole bands dedicated to a single focal statement or visual.
+- **`CHROME_RESTRAINT` (1–10, default: 8):**
+  - Higher = fewer boxes, fewer borders, fewer badges, fewer icons. Default to **removing borders** unless containment is functionally required.
 
 ---
 
-## 3. Typography Discipline
+## 2. Hard Bans (Gen-1 + Gen-2 + Copy Tells)
 
-1. **Clear Role Separation:**
-   - **Display / Headlines:** Tight letter-spacing (`-0.025em` to `-0.04em`), tight line-height (`1.05`–`1.15`), distinct display typeface or heavy weight contrast.
-   - **Body Copy:** Comfortable reading line-height (`1.55`–`1.65`), constrained measure (`55ch`–`68ch` max width for prose — never full-bleed 1200px wide paragraphs).
-   - **Eyebrows / Labels / Metadata:** `11px–12px`, uppercase or mono, deliberate tracking (`0.06em`–`0.1em`), `--tx-2` muted ink.
-   - **Numbers / KPIs / Tables:** ALWAYS apply `font-variant-numeric: tabular-nums` so numbers align vertically and don't jitter on update.
-2. **Hierarchy Contrast:** Limit to **4–5 font sizes per page** with unmistakable steps (e.g., `12px`, `14px`, `16px`, `24px`, `44px–60px`), rather than 9 slightly different sizes (`13px, 14px, 15px, 17px, 19px...`).
+### Visual Bans
+1. **NO Gen-1 Slop:** `#0F172A` + violet/cyan gradients, `✨` pills, 3 symmetric icon-top cards, glassmorphism glow blobs.
+2. **NO Gen-2 "Claude Beige" Uniform:** Never default to beige/cream + `Instrument Serif` with 1 italicized word + terracotta button + lonely rounded KPI card with 4 toy bars.
+3. **NO Default shadcn Marketing Look:** shadcn/ui is for accessible interactive mechanics (dialogs, selects, tables) — NEVER ship raw default shadcn card walls as a brand landing page.
+4. **NO Decorative Micro-Chrome:** Ban fake `● Online` dots, fake `⌘K` pills on marketing pages, redundant pill chips on every item, and decorative specs nobody asked for.
+5. **NO 100% CSS-Only Marketing Pages:** Always integrate real photography, bespoke artwork, video, or authentic live product UI.
 
----
-
-## 4. Surface & Elevation Restraint
-
-- Prefer **tonal surface shifts** (`--bg` Paper -> `--bg-2` Base-50) + **1px hairline borders** (`--ui`) over thick borders or muddy drop shadows.
-- Reserve elevated shadows (`--shadow-md`, `--shadow-lg`) strictly for floating layers: popovers, dropdowns, modals, and toasts.
-- Maintain a strict **4px / 8px spatial grid** (`4, 8, 12, 16, 20, 24, 32, 48, 64, 96`). Never mix arbitrary random margins (`13px`, `27px`, `38px`).
+### Copywriting & Typography Bans
+1. **NO Middle-Dot Eyebrows (`·` / `•`):** Ban `FEATURE · V2.4`, `STUDIO · EDITION 01` headers. Just write the actual title or real contextual label (e.g., a real date or chapter number).
+2. **NO Binary LLM Antithesis ("X, not Y"):** Ban *"Built for speed, not complexity"*, *"In 11 minutes, not 3 days"*, *"Clarity, not noise"*.
+3. **NO Empty SaaS Buzzwords:** Ban *"revolucione"*, *"escale seu fluxo"*, *"zero ruído visual"*, *"tudo em um só lugar"*, *"next-gen"*, *"seamless"*. Write concrete nouns, real mechanics, and plain verbs.
+4. **NO Uniform Timid Scale:** Display headings must create clear scale contrast (`3.5×–6×` over body size on editorial/landing pages), with tight optical tracking (`-0.03em` to `-0.045em`).
 
 ---
 
-## 5. Pre-Flight Taste Check (Before Finishing Any UI)
+## 3. Anti-Iteration-Drift Rule
 
-Ask yourself before handing code back:
-- [ ] Does the first screen have **one unmistakable visual focal point** and real product substance (not generic filler)?
-- [ ] Did I use at most **1 primary accent color** (`--accent`) for primary CTAs, keeping other colors strictly semantic?
-- [ ] If I squint at the page, is the typographic hierarchy immediately readable without relying on boxes around everything?
-- [ ] Are dark mode AND light mode equally intentional (using Flexoki `-600` in light and `-400` in dark)?
+When the user asks to *"improve"*, *"polish"*, or *"clean up"* an interface:
+- **DO NOT** revert back to symmetric cards, centered heroes, or generic borders.
+- **DO** sharpen alignment, tighten real copy, improve media framing, remove unnecessary chrome, and preserve the page's signature structural risk.

@@ -1,37 +1,52 @@
-# Anatomia do "AI Slop" (Geração 1 vs Geração 2)
+# Anatomia Real do "AI Slop" (Pesquisa de Fóruns, HN, Reddit & Designers)
 
-Entender **por que** uma tela "cheira a IA" é a habilidade mais valiosa para quebrar o padrão. Modelos de IA caem em duas gerações de clichês:
-
----
-
-## Geração 1 — O AI Slop Clássico (2023–2024)
-É o visual que todo mundo já reconhece de longe:
-- Fundo `#0F172A` (azul-marinho escuro) com blobs difusos roxo/ciano no fundo.
-- Gradiente `#6366F1 -> #A855F7 -> #06B6D4` em botões e no texto do `<h1>`.
-- Pílula centralizada no topo: `✨ Powered by AI`.
-- 3 cards simétricos idênticos com emoji (`🚀`, `⚡`, `🔥`) no topo e 2 linhas genéricas.
-- Depoimentos falsos de *"Jane Doe, CEO at Acme"*.
+Este documento sintetiza **por que humanos identificam uma tela feita por IA em menos de 0,5 segundo** — mesmo quando você remove gradientes roxos e troca as cores para tons "elegantes".
 
 ---
 
-## Geração 2 — O "Anti-Slop" que Virou o Novo AI Slop (2025–2026)
-**A armadilha mais sutil!** Quando você só troca as cores para creme + laranja sem mudar a estrutura mental da IA, surge o **AI Slop Geração 2**:
-- **Eyebrow mono genérico no topo:** `CATEGORIA · V2.4` em letras maiúsculas.
-- **Título tímido na mesma fonte sans:** tamanho pequeno demais, sem drama tipográfico, sem peso visual.
-- **Par de botões padrão:** 1 botão colorido arredondado + 1 botão cinza com borda do lado.
-- **Card "KPI de brinquedo" na direita:** uma caixinha arredondada com um número solto (`R$ 84.210`), um `+12,4%` verde e **4 retângulos coloridos fingindo ser um gráfico**.
-- **Rodapé técnico auto-referente:** textos como *"Zero ruído visual · Contraste AAA"* que nenhum produto real coloca na interface.
-- **Materialidade zerada:** tudo plano, sem textura, sem hierarquia de luz, sem produto real visível, sem fotografia ou ilustração de verdade.
+## Os 7 Motivos Estruturais (Não É Só Cor!)
+
+### 1. O "Anti-Slop" Virou o AI Slop Geração 2 (*"Claude Beige + Instrument Serif"*)
+- **Geração 1 (2023–2024):** Fundo `#0F172A`, gradiente `#6366F1 -> #A855F7 -> #06B6D4`, pílula `✨ Powered by AI`, 3 cards simétricos com emojis.
+- **Geração 2 (2025–2026):** Fundo bege/creme/off-white + **`Instrument Serif` com uma palavra em *itálico*** + eyebrow mono em caixa alta + borda fina `1px` + botão laranja/preto + caixinha arredondada na direita.
+- **Por que acontece:** Quando todas as IAs e prompts tentaram fugir do Geração 1, convergiram para o mesmo "bom gosto seguro" editorial. Hoje o bege + Instrument Serif itálico entrega IA tão rápido quanto o roxo antigo.
+
+### 2. Trocar "Skin" (Cores/Fontes) no Mesmo Esqueleto de Template
+Mudar paleta, fonte e `border-radius` mantendo o **mesmo esqueleto** (*Eyebrow → H1 → subtítulo de 2 linhas → 2 botões → card na direita → faixa de 4 colunas embaixo*) não cria identidade. O cérebro humano lê a **silhueta estrutural** antes de ler cor ou fonte.
+
+### 3. Interface 100% CSS Puro (Zero Mundo Real)
+Sites humanos marcantes ancoram o olhar em algo que existe fora do CSS:
+- Fotografia real com direção de arte, recorte intencional e luz real
+- Ilustração ou gráfico vetorial autoral feito sob medida
+- Produto real complexo funcionando (ou vídeo/captura real)
+- Marca/tipografia com personalidade física
+
+Quando 100% da página é construída apenas com `<div>` retangulares, bordas `1px`, texto e ícones Lucide finos, ela parece imediatamente um artefato sintético de código.
+
+### 4. "Overbuilding" e Pânico do Espaço Vazio
+Modelos de IA têm medo de deixar uma dobra com espaço negativo real (`140px–200px` de respiro entre seções ou apenas 1 imagem + 1 frase). Para "provar trabalho", eles poluem cada canto com:
+- Eyebrows técnicos no topo de toda seção
+- Status dots falsos (`● Online`, `● Liquidado`)
+- Atalhos decorativos (`⌘K`) onde ninguém pediu
+- Badges, chips e bordas em tudo — igualando o peso visual de todos os elementos e destruindo a hierarquia.
+
+### 5. Cacoetes Textuais e de Pontuação de LLM
+Mesmo num layout limpo, o texto entrega a IA na hora:
+- **Middle dot (`·` ou `•`) em eyebrows:** `VERSÃO 2.4 · DESIGN` ou `FINANCEIRO · PAINEL`
+- **Antítese binária ("X, não Y"):** *"em 11 minutos, não 3 dias"*, *"clareza, não ruído"*
+- **Travessão (`—`) excessivo e adjetivos vazios:** *"sem ruído visual"*, *"escale seu fluxo"*, *"experiência fluida e moderna"*.
+
+### 6. Regressão à Média Estatística (Zero Risco)
+LLMs calculam o centro da curva normal do que é "seguro e educado". Design humano memorável quase sempre contém **pelo menos uma decisão opinativa, assimétrica ou ligeiramente "estranha"** específica para aquela marca (uma foto ocupando 100% da tela, um índice sem nenhum card, um título que sangra a largura inteira, uma navegação fora do padrão).
+
+### 7. A Armadilha da Iteração (*Self-Optimizing to the Mean*)
+Cada vez que você pede para a IA *"deixar mais limpo / polido / profissional"* iterando sobre a própria saída dela, o modelo remove qualquer traço autoral e puxa o layout de volta para o padrão médio de Tailwind/shadcn.
 
 ---
 
-## O Que Diferencia Design Humano de Alto Nível (Stripe Press / Linear / Aesop / Teenage Engineering)
+## As 4 Regras de Quebra Real
 
-| Dimensão | Tela com Cara de IA | Tela com Cara de Estúdio Humano |
-| :--- | :--- | :--- |
-| **Tipografia** | 1 fonte segura, título 1.6× maior que o corpo, peso regular/bold padrão | Fonte com personalidade real, contraste forte (`4×` entre display e corpo), uso intencional de itálico/light/condensed e tracking óptico |
-| **Substância Visual** | Caixinhas vazias com 4 barrinhas de mentira | Interface real detalhada (linhas de tabela, avatares, estados reais, atalhos `⌘K`, filtros) ou fotografia/arte com direção |
-| **Materialidade** | Fundo chapado + borda `1px` plana em tudo | Camadas sutis de luz: highlight interno de `1px`, sombra composta suave, textura sutil ou contraste arquitetural seco (0px radius) |
-| **Composição** | 100% caixas contidas com o mesmo padding | Assimetria real, elementos sangrando na borda, linhas divisórias finas sem caixa ao redor de tudo, respiro corajoso |
-| **Identidade** | Mesma paleta para qualquer tipo de empresa | Identidade moldada ao nicho (escolhida em `references/visual-identities-catalog.md` ou extraída do Dribbble) |
-| **Copy** | Adjetivos vazios (*"moderno, ágil, sem ruído"*) | Linguagem concreta de quem usa a ferramenta no dia a dia |
+1. **Estrutura antes de cor:** escolha um **arquétipo estrutural diferente** (`molds/structural-archetypes.mold.md`), nunca troque só skin CSS.
+2. **Mídia real obrigatória em páginas de marca/marketing:** planeje fotografia real, ilustração autoral ou ferramenta viva real — nunca "card KPI de brinquedo com 4 barrinhas".
+3. **Corte de 40% (Subtração Ativa):** antes de entregar, delete pelo menos 40% da decoração que a IA inseriu por reflexo (eyebrows com `·`, badges sobrando, bordas redundantes, status dots falsos, métricas de preenchimento).
+4. **Preserve 1 escolha autoral de risco:** defina explicitamente no `DESIGN_SPEC.md` qual decisão foge da média estatística para aquele produto específico.
