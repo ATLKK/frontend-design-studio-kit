@@ -11,14 +11,15 @@ Swapping colors or fonts on the same template skeleton NEVER removes the AI feel
 
 ## Mandatory 4-Phase Workflow
 
-### Phase 1 — Structure & Real Media FIRST (`design-system-architect`)
-1. Read `.agents/skills/design-system-architect/SKILL.md` and `molds/structural-archetypes.mold.md`.
-2. Choose **1 of 4 structurally opposite archetypes** (NEVER skin-swap the generic 2-col hero + right KPI card skeleton):
-   - **A — Full-Bleed Media / Photographic Story** (real photography/visual owns 70–100% of viewport; zero cards)
-   - **B — Zero-Card Typographic Index** (zero rounded cards, zero shadows; bold type + 1px rules)
-   - **C — Tool-First Live Canvas** (zero marketing pitch; working interactive product immediately)
-   - **D — Broken Editorial Spread** (asymmetric grid, edge-bleeding media, `140–180px` desktop section breaks)
-3. Declare **1 Real Media Anchor** (photography, bespoke artwork, video, or working app — never 100% CSS boxes + Lucide icons) and **1 Deliberate Opinionated Risk** in `DESIGN_SPEC.md` (`templates/design-spec.template.md`).
+### Phase 1 — Radical Structure & Divergence FIRST (`design-system-architect`)
+1. Read `.agents/skills/design-system-architect/SKILL.md`, `references/divergence-techniques.md`, and `molds/structural-archetypes.mold.md`.
+2. **Break at least 2 of the 5 basic web reflexes** (never default to `h-16` horizontal topbar + `max-w-6xl mx-auto` + stacked safe boxes). Choose from the **5 Radical Archetypes**:
+   - **01 — Kinetic Poster + Vertical Rail** (`writing-mode: vertical-rl`, `12–16vw` variable type, halftone split)
+   - **02 — Spatial Workbench / Draggable Pinboard** (freeform draggable objects, bottom OS dock, zero vertical hero)
+   - **03 — Tactile Hardware Instrument** (physical chassis, rotary knob, rocker switches, OLED readout)
+   - **04 — Editorial Broadsheet + Marginalia** (newspaper masthead, `180px` marginalia gutter, drop-cap, vertical rules)
+   - **05 — Brutalist Command Archive** (0px corners, inverted highlight bar, `0ms` keyboard `J`/`K` navigation)
+3. Declare **1 Real Media / Tactile Anchor** (real photography, halftone/grain texture, hardware physics, or working app) and **1 Deliberate Opinionated Risk** in `DESIGN_SPEC.md` (`templates/design-spec.template.md`).
 4. Pick non-saturated typography & materiality from `references/visual-identities-catalog.md` and `tokens/identities.css` (avoid `Inter` defaults AND avoid the `Instrument Serif` italic beige uniform). Use `tokens/flexoki.css` specifically for reading/docs/knowledge tools.
 
 ### Phase 2 — Restraint & Copy Discipline (`anti-slop-taste`)
@@ -49,4 +50,4 @@ Swapping colors or fonts on the same template skeleton NEVER removes the AI feel
 - **Molds (`molds/`):** `structural-archetypes.mold.md`, `structural-archetypes.html` (4 live opposite architectures), `dashboard-analytics.mold.md`, `micro-interactions.mold.tsx`, `component-showcase.html`
 - **Tokens (`tokens/`):** `identities.css` (5 non-saturated materiality directions), `flexoki.css`, `flexoki.tokens.json`, `tailwind-v4-theme.css`, `motion-tokens.ts`
 - **Templates (`templates/`):** `project-brief.template.md`, `design-spec.template.md`, `globals-shadcn-flexoki.css`, `ui-audit-report.template.md`, `playwright-visual-check.spec.ts`
-- **References (`references/`):** `ai-slop-anatomy.md`, `visual-identities-catalog.md`, `stack-17-repos.md`, `anti-slop-color-swap.md`, `audit-checklist-62.md`
+- **References (`references/`):** `divergence-techniques.md`, `ai-slop-anatomy.md`, `visual-identities-catalog.md`, `stack-17-repos.md`, `anti-slop-color-swap.md`, `audit-checklist-62.md`

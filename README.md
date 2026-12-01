@@ -1,6 +1,6 @@
-# Frontend Design Studio Kit v3.0 — Structure, Media & Subtraction First
+# Frontend Design Studio Kit v4.0 — Radical Divergence, Real Craft & Zero Slop
 
-Uma base autocontida de **5 Skills para IA, 4 Arquétipos Estruturais Opostos, Catálogo de Fontes Não-Saturadas, Detector de AI Slop (Geração 1 e 2 + Corte de 40%), Tokens e Templates** pronta para você apontar em qualquer projeto.
+Uma base autocontida de **5 Skills para IA, Motor de Divergência Radical, 5 Arquétipos Interativos Fora do Básico, Catálogo de Fontes Não-Saturadas, Detector de AI Slop (Geração 1 e 2 + Corte de 40%), Tokens e Templates** pronta para você apontar em qualquer projeto.
 
 Compatível nativamente com **Antigravity (`GEMINI.md` + `.agents/skills/`)**, **Claude Code (`CLAUDE.md`)**, **Codex / Cursor (`AGENTS.md`)**, **Penpot (`tokens/flexoki.tokens.json`)**, **Tailwind CSS v4 + shadcn/ui** e **Playwright**.
 
@@ -17,8 +17,13 @@ Pesquisas em fóruns de design (Reddit `r/UI_Design`, `r/webdesign`, Hacker News
 
 ---
 
-## Abra no Navegador para Comparar Estruturas de Verdade
-- **4 Arquétipos Estruturais Opostos (com fontes reais):** abra [`molds/structural-archetypes.html`](./molds/structural-archetypes.html)
+## Abra no Navegador para Testar os 5 Arquétipos Divergentes ao Vivo
+- **5 Arquétipos Fora do Básico (todos interativos):** abra [`molds/structural-archetypes.html`](./molds/structural-archetypes.html)
+  1. **01 — Pôster Cinético + Trilho Vertical:** tipografia variável `12vw` reagindo ao cursor + navegação vertical `writing-mode: vertical-rl` + retícula halftone.
+  2. **02 — Mesa Espacial Arrastável:** prancheta sem scroll com objetos físicos arrastáveis, empilháveis e dock inferior estilo OS.
+  3. **03 — Hardware Tátil (Dieter Rams / Teenage Engineering):** chassi físico com dial rotativo giratório, chaves mecânicas clicáveis e visor OLED em tempo real.
+  4. **04 — Jornal Broadsheet com Marginalia:** masthead de jornal, capitular gigante, colunas com fios verticais e calha externa de notas.
+  5. **05 — Arquivo Hipertexto Brutalista:** zero cantos arredondados, seleção invertida em amarelo-ácido e navegação real por teclado (`J`/`K`) em `0ms`.
 - **Referência Flexoki 2.0 + Curvas Motion (para docs/leitura):** abra [`molds/component-showcase.html`](./molds/component-showcase.html)
 
 ---
@@ -38,8 +43,8 @@ frontend-design-studio-kit/
 │   └── ui-quality-audit/SKILL.md          # Auditoria 62 regras (P0–P3) + Playwright
 │
 ├── molds/
-│   ├── structural-archetypes.mold.md      # 4 arquiteturas opostas (Full-Bleed, Zero-Card, Tool-First, Spread)
-│   ├── structural-archetypes.html         # Demo interativa real dos 4 arquétipos com fontes carregadas
+│   ├── structural-archetypes.mold.md      # 5 arquétipos divergentes (Pôster Cinético, Mesa Arrastável, Hardware, Jornal, Comando J/K)
+│   ├── structural-archetypes.html         # Demo interativa dos 5 arquétipos fora do básico
 │   ├── dashboard-analytics.mold.md        # Blueprint para apps/dashboards densos reais
 │   ├── micro-interactions.mold.tsx        # Componentes React + Motion + Sonner
 │   └── component-showcase.html            # Paleta Flexoki 2.0 + laboratório de curvas Motion
@@ -58,6 +63,7 @@ frontend-design-studio-kit/
 │   └── playwright-visual-check.spec.ts    # Validação automatizada Desktop/Mobile
 │
 └── references/
+    ├── divergence-techniques.md           # Motor de Divergência Radical (quebra os 5 reflexos de site básico)
     ├── ai-slop-anatomy.md                 # Os 7 motivos reais do AI Slop (Reddit, HN, X, uxdesign.cc)
     ├── visual-identities-catalog.md       # Direções visuais + biblioteca de fontes não-saturadas
     ├── stack-17-repos.md                  # Os 17 repositórios open-source + comandos

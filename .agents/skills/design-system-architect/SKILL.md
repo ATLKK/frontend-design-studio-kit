@@ -17,12 +17,13 @@ description: >-
 
 Never jump straight to code. Lock these 4 decisions first:
 
-### Decision 1 — Pick a Structural Archetype (from `molds/structural-archetypes.mold.md`)
-NEVER default to *"2-col hero + eyebrow + 2 buttons + right card + 4-col bar"*. Pick ONE structurally distinct architecture:
-1. **Full-Bleed Media / Photographic Story:** Real photography or bespoke visual fills 65–100% of the first viewport; minimal unboxed typography layered cleanly; zero cards above the fold.
-2. **Zero-Card Typographic Index:** No rounded cards, no shadows, no icon grids — stark numbered rows, full-width horizontal rules, oversized display type, hover previews, massive negative space.
-3. **Tool-First Live Canvas:** Zero marketing pitch above the fold — the user lands directly inside a real, usable interactive workspace/tool (filters, live data, real controls).
-4. **Broken Editorial Spread:** Asymmetric magazine pacing (`140px–180px` desktop section breaks), media bleeding past the container edge, varied block heights, zero symmetric 3-column feature walls.
+### Decision 1 — Break Basic Web Reflexes (`references/divergence-techniques.md` + `molds/structural-archetypes.mold.md`)
+NEVER default to *"horizontal `h-16` topbar + `max-w-6xl mx-auto` + stacked rectangular cards"*. Break at least **2 of the 5 basic template reflexes** (navigation geometry, spatial model, physical materiality, extreme typographic scale, meaningful tactile interaction) by picking ONE radically distinct archetype:
+1. **Kinetic Poster + Vertical Rail:** Rotated `writing-mode: vertical-rl` edge nav, `12vw–16vw` cursor-reactive variable typography, halftone artwork split, zero horizontal topbar.
+2. **Spatial Workbench / Draggable Pinboard:** Freeform interactive canvas where artifacts can be dragged, stacked, and inspected over a drafting grid with a bottom OS dock.
+3. **Tactile Hardware Instrument:** Molded physical chassis, recessed dot-matrix display, interactive rotary dials and physical rocker switches (Dieter Rams / Teenage Engineering feel).
+4. **Editorial Broadsheet with Marginalia Gutter:** Real newspaper masthead, `180px` outer marginalia footnote gutter, vertical column rules, oversized drop-cap, halftone imagery.
+5. **Brutalist Hypertext Command Archive:** Zero rounded corners, stark inverted selection bar, instant `0ms` keyboard navigation (`J`/`K`/`Enter`) + live inspector.
 
 ### Decision 2 — Define the Real Media Anchor (Ban "100% CSS-Only Pages")
 Specify what anchors the page visually outside of CSS rectangles and Lucide icons:
