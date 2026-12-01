@@ -1,0 +1,149 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "meta": {
+    "name": "Flexoki 2.0 Ink & Paper Design Tokens",
+    "source": "Steph Ango (MIT) + Anti-AI-Slop Curated Spec",
+    "compatibleWith": ["Penpot", "Figma Tokens Studio", "Style Dictionary", "Tailwind CSS v4", "shadcn/ui"]
+  },
+  "color": {
+    "base": {
+      "paper": { "$value": "#FFFCF0", "$type": "color", "$description": "Light mode canvas (replaces #FFFFFF)" },
+      "50":    { "$value": "#F2F0E5", "$type": "color", "$description": "Light secondary surface (BG-2)" },
+      "100":   { "$value": "#E6E4D9", "$type": "color", "$description": "Light hairline border (UI)" },
+      "150":   { "$value": "#DAD8CE", "$type": "color", "$description": "Light hovered border (UI-2)" },
+      "200":   { "$value": "#CECDC3", "$type": "color", "$description": "Light active border (UI-3) / Dark primary text (TX)" },
+      "300":   { "$value": "#B7B5AC", "$type": "color", "$description": "Light faint text (TX-3)" },
+      "400":   { "$value": "#9F9D96", "$type": "color" },
+      "500":   { "$value": "#878580", "$type": "color", "$description": "Dark muted text (TX-2)" },
+      "600":   { "$value": "#6F6E69", "$type": "color", "$description": "Light muted text (TX-2)" },
+      "700":   { "$value": "#575653", "$type": "color", "$description": "Dark faint text (TX-3)" },
+      "800":   { "$value": "#403E3C", "$type": "color", "$description": "Dark active border (UI-3)" },
+      "850":   { "$value": "#343331", "$type": "color", "$description": "Dark hovered border (UI-2)" },
+      "900":   { "$value": "#282726", "$type": "color", "$description": "Dark hairline border (UI)" },
+      "950":   { "$value": "#1C1B1A", "$type": "color", "$description": "Dark card/panel surface (BG-2)" },
+      "black": { "$value": "#100F0F", "$type": "color", "$description": "Dark mode canvas (replaces #0F172A) / Light primary text (TX)" }
+    },
+    "red": {
+      "50":  { "$value": "#FFE1D5", "$type": "color" },
+      "100": { "$value": "#FFCABB", "$type": "color" },
+      "200": { "$value": "#F89A8A", "$type": "color" },
+      "300": { "$value": "#E8705F", "$type": "color" },
+      "400": { "$value": "#D14D41", "$type": "color", "$description": "Dark mode primary danger (4.4:1)" },
+      "500": { "$value": "#C03E35", "$type": "color" },
+      "600": { "$value": "#AF3029", "$type": "color", "$description": "Light mode primary danger (6.2:1 AA)" },
+      "700": { "$value": "#942822", "$type": "color" },
+      "800": { "$value": "#6C201C", "$type": "color" },
+      "900": { "$value": "#3E1715", "$type": "color" }
+    },
+    "orange": {
+      "50":  { "$value": "#FFE7CE", "$type": "color" },
+      "100": { "$value": "#FED3AF", "$type": "color" },
+      "200": { "$value": "#F9AE77", "$type": "color" },
+      "300": { "$value": "#EC8B49", "$type": "color" },
+      "400": { "$value": "#DA702C", "$type": "color", "$description": "Dark mode primary accent (5.8:1 AA)" },
+      "500": { "$value": "#CB6120", "$type": "color" },
+      "600": { "$value": "#BC5215", "$type": "color", "$description": "Light mode primary accent (4.7:1 AA)" },
+      "700": { "$value": "#9D4310", "$type": "color" },
+      "800": { "$value": "#71320D", "$type": "color" },
+      "900": { "$value": "#40200D", "$type": "color" }
+    },
+    "yellow": {
+      "50":  { "$value": "#FAEEC6", "$type": "color" },
+      "100": { "$value": "#F6E2A0", "$type": "color" },
+      "200": { "$value": "#ECCB60", "$type": "color" },
+      "300": { "$value": "#DFB431", "$type": "color" },
+      "400": { "$value": "#D0A215", "$type": "color", "$description": "Dark mode warning (8.1:1 AAA)" },
+      "500": { "$value": "#BE9207", "$type": "color" },
+      "600": { "$value": "#AD8301", "$type": "color", "$description": "Light mode warning (3.4:1 LG)" },
+      "700": { "$value": "#8E6B01", "$type": "color" },
+      "800": { "$value": "#664D01", "$type": "color" },
+      "900": { "$value": "#3A2D04", "$type": "color" }
+    },
+    "green": {
+      "50":  { "$value": "#EDEECF", "$type": "color" },
+      "100": { "$value": "#DDE2B2", "$type": "color" },
+      "200": { "$value": "#BEC97E", "$type": "color" },
+      "300": { "$value": "#A0AF54", "$type": "color" },
+      "400": { "$value": "#879A39", "$type": "color", "$description": "Dark mode success (6.1:1 AA)" },
+      "500": { "$value": "#768D21", "$type": "color" },
+      "600": { "$value": "#66800B", "$type": "color", "$description": "Light mode success (4.4:1 LG)" },
+      "700": { "$value": "#536907", "$type": "color" },
+      "800": { "$value": "#3D4C07", "$type": "color" },
+      "900": { "$value": "#252D09", "$type": "color" }
+    },
+    "cyan": {
+      "50":  { "$value": "#DDF1E4", "$type": "color" },
+      "100": { "$value": "#BFE8D9", "$type": "color" },
+      "200": { "$value": "#87D3C3", "$type": "color" },
+      "300": { "$value": "#5ABDAC", "$type": "color" },
+      "400": { "$value": "#3AA99F", "$type": "color", "$description": "Dark mode code/tag (6.7:1 AA)" },
+      "500": { "$value": "#2F968D", "$type": "color" },
+      "600": { "$value": "#24837B", "$type": "color", "$description": "Light mode code/tag (4.4:1 LG)" },
+      "700": { "$value": "#1C6C66", "$type": "color" },
+      "800": { "$value": "#164F4A", "$type": "color" },
+      "900": { "$value": "#122F2C", "$type": "color" }
+    },
+    "blue": {
+      "50":  { "$value": "#E1ECEB", "$type": "color" },
+      "100": { "$value": "#C6DDE8", "$type": "color" },
+      "200": { "$value": "#92BFDB", "$type": "color" },
+      "300": { "$value": "#66A0C8", "$type": "color" },
+      "400": { "$value": "#4385BE", "$type": "color", "$description": "Dark mode link/info (4.9:1 AA)" },
+      "500": { "$value": "#3171B2", "$type": "color" },
+      "600": { "$value": "#205EA6", "$type": "color", "$description": "Light mode link/info (6.4:1 AA)" },
+      "700": { "$value": "#1A4F8C", "$type": "color" },
+      "800": { "$value": "#163B66", "$type": "color" },
+      "900": { "$value": "#12253B", "$type": "color" }
+    },
+    "purple": {
+      "50":  { "$value": "#F0EAEC", "$type": "color" },
+      "100": { "$value": "#E2D9E9", "$type": "color" },
+      "200": { "$value": "#C4B9E0", "$type": "color" },
+      "300": { "$value": "#A699D0", "$type": "color" },
+      "400": { "$value": "#8B7EC8", "$type": "color", "$description": "Dark mode syntax constant (5.4:1 AA)" },
+      "500": { "$value": "#735EB5", "$type": "color" },
+      "600": { "$value": "#5E409D", "$type": "color", "$description": "Light mode syntax constant (7.6:1 AAA)" },
+      "700": { "$value": "#4F3685", "$type": "color" },
+      "800": { "$value": "#3C2A62", "$type": "color" },
+      "900": { "$value": "#261C39", "$type": "color" }
+    },
+    "magenta": {
+      "50":  { "$value": "#FEE4E5", "$type": "color" },
+      "100": { "$value": "#FCCFDA", "$type": "color" },
+      "200": { "$value": "#F4A4C2", "$type": "color" },
+      "300": { "$value": "#E47DA8", "$type": "color" },
+      "400": { "$value": "#CE5D97", "$type": "color", "$description": "Dark mode chart series (5.1:1 AA)" },
+      "500": { "$value": "#B74583", "$type": "color" },
+      "600": { "$value": "#A02F6F", "$type": "color", "$description": "Light mode chart series (6.5:1 AA)" },
+      "700": { "$value": "#87285E", "$type": "color" },
+      "800": { "$value": "#641F46", "$type": "color" },
+      "900": { "$value": "#39172B", "$type": "color" }
+    }
+  },
+  "antiSlopReplacements": {
+    "#FFFFFF": { "use": "#FFFCF0", "token": "color.base.paper", "reason": "Warm paper prevents screen glare" },
+    "#0F172A": { "use": "#100F0F", "token": "color.base.black", "reason": "Neutral ink dark instead of generic AI blue-slate" },
+    "#EF4444": { "use": "#AF3029 / #D14D41", "token": "color.red.600 / 400", "reason": "Grounded ink red instead of harsh alert red" },
+    "#6366F1": { "use": "#BC5215 / #DA702C", "token": "color.orange.600 / 400", "reason": "Editorial warm copper accent instead of cliché AI indigo-purple" },
+    "#FACC15": { "use": "#AD8301 / #D0A215", "token": "color.yellow.600 / 400", "reason": "Ochre yellow readable on Paper without glare" },
+    "#22C55E": { "use": "#66800B / #879A39", "token": "color.green.600 / 400", "reason": "Restrained olive ink instead of plastic neon mint" },
+    "#06B6D4": { "use": "#24837B / #3AA99F", "token": "color.cyan.600 / 400", "reason": "Crisp mineral teal instead of cyberpunk neon" },
+    "#3B82F6": { "use": "#205EA6 / #4385BE", "token": "color.blue.600 / 400", "reason": "Classic fountain-pen blue instead of electric template blue" },
+    "#A855F7": { "use": "#5E409D / #8B7EC8", "token": "color.purple.600 / 400", "reason": "Muted print purple for syntax/badges only" },
+    "#EC4899": { "use": "#A02F6F / #CE5D97", "token": "color.magenta.600 / 400", "reason": "Low-saturation berry ink for chart series" }
+  },
+  "motion": {
+    "duration": {
+      "instant":   { "$value": "100ms", "$type": "duration", "$description": "Tactile button press / active scale" },
+      "micro":     { "$value": "150ms", "$type": "duration", "$description": "Hover states, toggle switches, checkboxes" },
+      "popover":   { "$value": "180ms", "$type": "duration", "$description": "Tooltips, small popovers, dropdowns" },
+      "panel":     { "$value": "240ms", "$type": "duration", "$description": "Menus, select lists, accordion expand" },
+      "modal":     { "$value": "280ms", "$type": "duration", "$description": "Modals, drawers, sheets (exit at 180-200ms)" }
+    },
+    "easing": {
+      "uiOut":     { "$value": [0.23, 1, 0.32, 1], "$type": "cubicBezier", "$description": "Strong ease-out for UI entrances (Emil Kowalski)" },
+      "uiInOut":   { "$value": [0.77, 0, 0.175, 1], "$type": "cubicBezier", "$description": "On-screen spatial movement" },
+      "drawer":    { "$value": [0.32, 0.72, 0, 1], "$type": "cubicBezier", "$description": "iOS-style sheet/drawer deceleration" }
+    }
+  }
+}

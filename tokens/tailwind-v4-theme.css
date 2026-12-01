@@ -1,0 +1,73 @@
+/* ==========================================================================
+   Tailwind CSS v4 @theme Configuration — Flexoki 2.0 + Motion Craft
+   Drop into your `src/app/globals.css` or `src/index.css`
+   ========================================================================== */
+
+@import "tailwindcss";
+@import "./flexoki.css";
+
+@theme inline {
+  /* Semantic UI Colors */
+  --color-canvas: var(--bg);
+  --color-surface: var(--bg-2);
+  --color-border-subtle: var(--ui);
+  --color-border-hover: var(--ui-2);
+  --color-border-strong: var(--ui-3);
+
+  --color-ink: var(--tx);
+  --color-ink-muted: var(--tx-2);
+  --color-ink-faint: var(--tx-3);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+
+  --color-link: var(--link);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-syntax: var(--syntax-const);
+  --color-series-alt: var(--series-alt);
+
+  /* Typography Stacks (Swap Display font per project Taste Brief) */
+  --font-display: "Instrument Serif", "Newsreader", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Emil Kowalski Easing Tokens */
+  --ease-ui-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-ui-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Radii Discipline */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--tx);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Respect user accessibility preferences */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

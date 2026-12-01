@@ -1,0 +1,221 @@
+/* ==========================================================================
+   FLEXOKI 2.0 — Complete Ink & Paper Color System (Steph Ango, MIT)
+   Curated as an Anti-AI-Slop Foundation for Light & Dark UI Design
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. PRIMITIVE PALETTE — Base (Paper to Black)
+     ------------------------------------------------------------------------ */
+  --flexoki-paper: #FFFCF0;      /* OKLCH 99.0% 0.016 95°  | Replaces #FFFFFF */
+  --flexoki-base-50: #F2F0E5;
+  --flexoki-base-100: #E6E4D9;
+  --flexoki-base-150: #DAD8CE;
+  --flexoki-base-200: #CECDC3;
+  --flexoki-base-300: #B7B5AC;
+  --flexoki-base-400: #9F9D96;
+  --flexoki-base-500: #878580;
+  --flexoki-base-600: #6F6E69;
+  --flexoki-base-700: #575653;
+  --flexoki-base-800: #403E3C;
+  --flexoki-base-850: #343331;
+  --flexoki-base-900: #282726;
+  --flexoki-base-950: #1C1B1A;
+  --flexoki-black: #100F0F;      /* OKLCH 17.0% 0.002 17°  | Replaces #0F172A */
+
+  /* ------------------------------------------------------------------------
+     2. PRIMITIVE PALETTE — Red (Danger / Error)
+     Light 600: #AF3029 (6.2:1 AA) | Dark 400: #D14D41 (4.4:1 LG)
+     Replaces glaring AI #EF4444
+     ------------------------------------------------------------------------ */
+  --flexoki-red-50: #FFE1D5;
+  --flexoki-red-100: #FFCABB;
+  --flexoki-red-200: #F89A8A;
+  --flexoki-red-300: #E8705F;
+  --flexoki-red-400: #D14D41;
+  --flexoki-red-500: #C03E35;
+  --flexoki-red-600: #AF3029;
+  --flexoki-red-700: #942822;
+  --flexoki-red-800: #6C201C;
+  --flexoki-red-900: #3E1715;
+
+  /* ------------------------------------------------------------------------
+     3. PRIMITIVE PALETTE — Orange (Primary Warm Accent)
+     Light 600: #BC5215 (4.7:1 AA) | Dark 400: #DA702C (5.8:1 AA)
+     Replaces default AI #6366F1 purple-indigo buttons
+     ------------------------------------------------------------------------ */
+  --flexoki-orange-50: #FFE7CE;
+  --flexoki-orange-100: #FED3AF;
+  --flexoki-orange-200: #F9AE77;
+  --flexoki-orange-300: #EC8B49;
+  --flexoki-orange-400: #DA702C;
+  --flexoki-orange-500: #CB6120;
+  --flexoki-orange-600: #BC5215;
+  --flexoki-orange-700: #9D4310;
+  --flexoki-orange-800: #71320D;
+  --flexoki-orange-900: #40200D;
+
+  /* ------------------------------------------------------------------------
+     4. PRIMITIVE PALETTE — Yellow (Warning / Pending)
+     Light 600: #AD8301 (3.4:1 LG) | Dark 400: #D0A215 (8.1:1 AAA)
+     Replaces harsh AI #FACC15 neon lemon
+     ------------------------------------------------------------------------ */
+  --flexoki-yellow-50: #FAEEC6;
+  --flexoki-yellow-100: #F6E2A0;
+  --flexoki-yellow-200: #ECCB60;
+  --flexoki-yellow-300: #DFB431;
+  --flexoki-yellow-400: #D0A215;
+  --flexoki-yellow-500: #BE9207;
+  --flexoki-yellow-600: #AD8301;
+  --flexoki-yellow-700: #8E6B01;
+  --flexoki-yellow-800: #664D01;
+  --flexoki-yellow-900: #3A2D04;
+
+  /* ------------------------------------------------------------------------
+     5. PRIMITIVE PALETTE — Green (Success / Positive)
+     Light 600: #66800B (4.4:1 LG) | Dark 400: #879A39 (6.1:1 AA)
+     Replaces plastic AI #22C55E neon mint
+     ------------------------------------------------------------------------ */
+  --flexoki-green-50: #EDEECF;
+  --flexoki-green-100: #DDE2B2;
+  --flexoki-green-200: #BEC97E;
+  --flexoki-green-300: #A0AF54;
+  --flexoki-green-400: #879A39;
+  --flexoki-green-500: #768D21;
+  --flexoki-green-600: #66800B;
+  --flexoki-green-700: #536907;
+  --flexoki-green-800: #3D4C07;
+  --flexoki-green-900: #252D09;
+
+  /* ------------------------------------------------------------------------
+     6. PRIMITIVE PALETTE — Cyan (Code / Tags / Secondary Data)
+     Light 600: #24837B (4.4:1 LG) | Dark 400: #3AA99F (6.7:1 AA)
+     Replaces cyber AI #06B6D4
+     ------------------------------------------------------------------------ */
+  --flexoki-cyan-50: #DDF1E4;
+  --flexoki-cyan-100: #BFE8D9;
+  --flexoki-cyan-200: #87D3C3;
+  --flexoki-cyan-300: #5ABDAC;
+  --flexoki-cyan-400: #3AA99F;
+  --flexoki-cyan-500: #2F968D;
+  --flexoki-cyan-600: #24837B;
+  --flexoki-cyan-700: #1C6C66;
+  --flexoki-cyan-800: #164F4A;
+  --flexoki-cyan-900: #122F2C;
+
+  /* ------------------------------------------------------------------------
+     7. PRIMITIVE PALETTE — Blue (Links / Focus / Info)
+     Light 600: #205EA6 (6.4:1 AA) | Dark 400: #4385BE (4.9:1 AA)
+     Replaces electric AI #3B82F6
+     ------------------------------------------------------------------------ */
+  --flexoki-blue-50: #E1ECEB;
+  --flexoki-blue-100: #C6DDE8;
+  --flexoki-blue-200: #92BFDB;
+  --flexoki-blue-300: #66A0C8;
+  --flexoki-blue-400: #4385BE;
+  --flexoki-blue-500: #3171B2;
+  --flexoki-blue-600: #205EA6;
+  --flexoki-blue-700: #1A4F8C;
+  --flexoki-blue-800: #163B66;
+  --flexoki-blue-900: #12253B;
+
+  /* ------------------------------------------------------------------------
+     8. PRIMITIVE PALETTE — Purple (Syntax Constants / Small Badges Only)
+     Light 600: #5E409D (7.6:1 AAA) | Dark 400: #8B7EC8 (5.4:1 AA)
+     Replaces overused AI #A855F7 neon purple
+     ------------------------------------------------------------------------ */
+  --flexoki-purple-50: #F0EAEC;
+  --flexoki-purple-100: #E2D9E9;
+  --flexoki-purple-200: #C4B9E0;
+  --flexoki-purple-300: #A699D0;
+  --flexoki-purple-400: #8B7EC8;
+  --flexoki-purple-500: #735EB5;
+  --flexoki-purple-600: #5E409D;
+  --flexoki-purple-700: #4F3685;
+  --flexoki-purple-800: #3C2A62;
+  --flexoki-purple-900: #261C39;
+
+  /* ------------------------------------------------------------------------
+     9. PRIMITIVE PALETTE — Magenta (Chart Series / Annotations)
+     Light 600: #A02F6F (6.5:1 AA) | Dark 400: #CE5D97 (5.1:1 AA)
+     Replaces cheap AI #EC4899 hot pink
+     ------------------------------------------------------------------------ */
+  --flexoki-magenta-50: #FEE4E5;
+  --flexoki-magenta-100: #FCCFDA;
+  --flexoki-magenta-200: #F4A4C2;
+  --flexoki-magenta-300: #E47DA8;
+  --flexoki-magenta-400: #CE5D97;
+  --flexoki-magenta-500: #B74583;
+  --flexoki-magenta-600: #A02F6F;
+  --flexoki-magenta-700: #87285E;
+  --flexoki-magenta-800: #641F46;
+  --flexoki-magenta-900: #39172B;
+
+  /* ------------------------------------------------------------------------
+     10. SEMANTIC TOKENS — Light Mode (Paper Base)
+     ------------------------------------------------------------------------ */
+  --bg: var(--flexoki-paper);
+  --bg-2: var(--flexoki-base-50);
+  --ui: var(--flexoki-base-100);
+  --ui-2: var(--flexoki-base-150);
+  --ui-3: var(--flexoki-base-200);
+  --tx: var(--flexoki-black);          /* 18.6:1 AAA on Paper */
+  --tx-2: var(--flexoki-base-600);     /*  5.0:1 AA  on Paper */
+  --tx-3: var(--flexoki-base-300);     /* Decorative / disabled only */
+
+  --accent: var(--flexoki-orange-600);
+  --accent-hover: var(--flexoki-orange-700);
+  --accent-soft: var(--flexoki-orange-50);
+  --link: var(--flexoki-blue-600);
+  --link-hover: var(--flexoki-blue-700);
+  --success: var(--flexoki-green-600);
+  --success-soft: var(--flexoki-green-50);
+  --warning: var(--flexoki-yellow-600);
+  --warning-soft: var(--flexoki-yellow-50);
+  --danger: var(--flexoki-red-600);
+  --danger-soft: var(--flexoki-red-50);
+  --info: var(--flexoki-cyan-600);
+  --info-soft: var(--flexoki-cyan-50);
+  --syntax-const: var(--flexoki-purple-600);
+  --series-alt: var(--flexoki-magenta-600);
+
+  /* Soft elevation — prefer hairline borders + tinted ambient shadows over heavy drops */
+  --shadow-sm: 0 1px 2px rgba(16, 15, 15, 0.05);
+  --shadow-md: 0 4px 12px -2px rgba(16, 15, 15, 0.08), 0 0 0 1px var(--ui);
+  --shadow-lg: 0 16px 36px -8px rgba(16, 15, 15, 0.12), 0 0 0 1px var(--ui-2);
+}
+
+.dark,
+[data-theme="dark"] {
+  /* ------------------------------------------------------------------------
+     SEMANTIC TOKENS — Dark Mode (Ink Black Base)
+     ------------------------------------------------------------------------ */
+  --bg: var(--flexoki-black);          /* #100F0F */
+  --bg-2: var(--flexoki-base-950);     /* #1C1B1A cards/panels */
+  --ui: var(--flexoki-base-900);       /* #282726 subtle borders */
+  --ui-2: var(--flexoki-base-850);     /* #343331 hovered borders */
+  --ui-3: var(--flexoki-base-800);     /* #403E3C active borders */
+  --tx: var(--flexoki-base-200);       /* #CECDC3 — 12.0:1 AAA on Black */
+  --tx-2: var(--flexoki-base-500);     /* #878580 —  5.2:1 AA  on Black */
+  --tx-3: var(--flexoki-base-700);     /* #575653 — muted/disabled */
+
+  --accent: var(--flexoki-orange-400);
+  --accent-hover: var(--flexoki-orange-300);
+  --accent-soft: var(--flexoki-orange-900);
+  --link: var(--flexoki-blue-400);
+  --link-hover: var(--flexoki-blue-300);
+  --success: var(--flexoki-green-400);
+  --success-soft: var(--flexoki-green-900);
+  --warning: var(--flexoki-yellow-400);
+  --warning-soft: var(--flexoki-yellow-900);
+  --danger: var(--flexoki-red-400);
+  --danger-soft: var(--flexoki-red-900);
+  --info: var(--flexoki-cyan-400);
+  --info-soft: var(--flexoki-cyan-900);
+  --syntax-const: var(--flexoki-purple-400);
+  --series-alt: var(--flexoki-magenta-400);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 18px -4px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--ui);
+  --shadow-lg: 0 20px 44px -10px rgba(0, 0, 0, 0.65), 0 0 0 1px var(--ui-2);
+}
